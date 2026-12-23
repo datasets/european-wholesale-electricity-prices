@@ -91,7 +91,7 @@
           {
             "name": "price_eur_per_mwh",
             "type": "number",
-            "description": "Average day-ahead price over the month, as published by SMARD. Euros per megawatt hour. Negative when suppliers paid to have power taken."
+            "description": "Average day-ahead price over the month, as published by SMARD. Euros per megawatt hour. Negative when generators paid to have power taken."
           }
         ]
       }
@@ -126,7 +126,7 @@
           {
             "name": "price_eur_per_mwh",
             "type": "number",
-            "description": "Average of the daily prices in the year. Euros per megawatt hour. Negative when suppliers paid to have power taken."
+            "description": "Average of the daily prices in the year. Euros per megawatt hour. Negative when generators paid to have power taken."
           },
           {
             "name": "days",
@@ -166,7 +166,7 @@
           {
             "name": "price_eur_per_mwh",
             "type": "number",
-            "description": "Average day-ahead price over the day. Euros per megawatt hour. Negative when suppliers paid to have power taken."
+            "description": "Average day-ahead price over the day. Euros per megawatt hour. Negative when generators paid to have power taken."
           }
         ]
       }
@@ -223,7 +223,10 @@
               "tickCount": 6
             },
             "scale": {
-              "domainMin": 0
+              "domain": [
+                0,
+                600
+              ]
             }
           },
           "color": {
@@ -278,7 +281,7 @@
     {
       "name": "prices-2019-2025",
       "title": "In 2019 power cost €38 to €51 across these markets; by 2025, €60 to €116",
-      "description": "Average price per megawatt hour in 2019 (grey) and 2025 (black). Southern Sweden and France had the cheapest power in 2025, northern Italy the dearest.",
+      "description": "Average price per megawatt hour in 2019 (grey), when prices were closest together, and 2025 (black). Southern Sweden and France had the cheapest power in 2025, northern Italy the dearest.",
       "resources": [
         "yearly"
       ],
