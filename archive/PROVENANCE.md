@@ -1,0 +1,6 @@
+# Provenance
+
+- Prices: Bundesnetzagentur (Germany's Federal Network Agency), SMARD.de, chart-data files `https://www.smard.de/app/chart_data/<series>/DE/<series>_DE_<day|month>_<start>.json`, read in full on 23 December 2026 by `scripts/build.py --full`.
+- `smard-market-data-configuration.json`: SMARD's own list of series, from https://www.smard.de/app/chart_configuration/market_data_configuration.json (23 December 2026). The build stops if a price series changes its number or name.
+- Terms, https://www.smard.de/en/datennutzung, read 23 December 2026: "Data from the section Market data visuals, which can be downloaded showing longer periods of time from the Download section, is licensed under a Creative Commons Attribution 4.0 International Licence." The page adds: "We are currently conducting a thorough examination of legal licensing issues relating to wholesale prices as part of the ongoing HEDWIG determination proceedings." Credit line asked for: "Bundesnetzagentur | SMARD.de".
+- Cross-check: daily averages for Germany, western and eastern Denmark, southern Norway and southern Sweden on every day of November 2026 match those calculated from the Danish grid operator's open data (Energinet, api.energidataservice.dk, DayAheadPrices) to within €0.01.

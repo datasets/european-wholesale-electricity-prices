@@ -1,0 +1,2037 @@
+month,country,bidding_zone,price_eur_per_mwh
+2015-01-01,Czechia,CZ,29.48
+2015-01-01,Denmark (east),DK2,29.15
+2015-01-01,Denmark (west),DK1,25.75
+2015-01-01,Hungary,HU,42.19
+2015-01-01,Norway (south),NO2,28.56
+2015-01-01,Slovenia,SI,42.23
+2015-01-01,Sweden (south),SE4,30.46
+2015-01-01,Switzerland,CH,44.00
+2015-02-01,Belgium,BE,50.55
+2015-02-01,Czechia,CZ,36.14
+2015-02-01,Denmark (east),DK2,30.95
+2015-02-01,Denmark (west),DK1,29.27
+2015-02-01,France,FR,50.15
+2015-02-01,"Germany, Austria and Luxembourg",DE-AT-LU,36.72
+2015-02-01,Hungary,HU,41.26
+2015-02-01,Italy (north),IT-North,54.80
+2015-02-01,Netherlands,NL,46.38
+2015-02-01,Norway (south),NO2,28.50
+2015-02-01,Slovenia,SI,41.99
+2015-02-01,Sweden (south),SE4,31.11
+2015-02-01,Switzerland,CH,50.86
+2015-03-01,Belgium,BE,47.07
+2015-03-01,Czechia,CZ,30.67
+2015-03-01,Denmark (east),DK2,27.50
+2015-03-01,Denmark (west),DK1,26.50
+2015-03-01,France,FR,43.81
+2015-03-01,"Germany, Austria and Luxembourg",DE-AT-LU,31.34
+2015-03-01,Hungary,HU,35.68
+2015-03-01,Italy (north),IT-North,51.72
+2015-03-01,Netherlands,NL,42.21
+2015-03-01,Norway (south),NO2,24.79
+2015-03-01,Slovenia,SI,36.36
+2015-03-01,Sweden (south),SE4,26.51
+2015-03-01,Switzerland,CH,44.52
+2015-04-01,Belgium,BE,47.67
+2015-04-01,Czechia,CZ,29.76
+2015-04-01,Denmark (east),DK2,26.45
+2015-04-01,Denmark (west),DK1,25.52
+2015-04-01,France,FR,39.54
+2015-04-01,"Germany, Austria and Luxembourg",DE-AT-LU,29.72
+2015-04-01,Hungary,HU,34.08
+2015-04-01,Italy (north),IT-North,49.32
+2015-04-01,Netherlands,NL,41.36
+2015-04-01,Norway (south),NO2,24.73
+2015-04-01,Slovenia,SI,34.85
+2015-04-01,Sweden (south),SE4,25.71
+2015-04-01,Switzerland,CH,38.25
+2015-05-01,Belgium,BE,37.64
+2015-05-01,Czechia,CZ,25.41
+2015-05-01,Denmark (east),DK2,23.48
+2015-05-01,Denmark (west),DK1,22.03
+2015-05-01,France,FR,26.48
+2015-05-01,"Germany, Austria and Luxembourg",DE-AT-LU,25.36
+2015-05-01,Hungary,HU,29.65
+2015-05-01,Italy (north),IT-North,48.00
+2015-05-01,Netherlands,NL,37.38
+2015-05-01,Norway (south),NO2,21.54
+2015-05-01,Slovenia,SI,30.41
+2015-05-01,Sweden (south),SE4,23.31
+2015-05-01,Switzerland,CH,25.05
+2015-06-01,Belgium,BE,39.02
+2015-06-01,Czechia,CZ,30.64
+2015-06-01,Denmark (east),DK2,21.51
+2015-06-01,Denmark (west),DK1,19.13
+2015-06-01,France,FR,32.10
+2015-06-01,"Germany, Austria and Luxembourg",DE-AT-LU,30.06
+2015-06-01,Hungary,HU,33.92
+2015-06-01,Italy (north),IT-North,48.48
+2015-06-01,Netherlands,NL,38.71
+2015-06-01,Norway (south),NO2,13.56
+2015-06-01,Slovenia,SI,34.12
+2015-06-01,Sweden (south),SE4,20.14
+2015-06-01,Switzerland,CH,30.42
+2015-07-01,Belgium,BE,42.61
+2015-07-01,Czechia,CZ,36.71
+2015-07-01,Denmark (east),DK2,13.79
+2015-07-01,Denmark (west),DK1,13.65
+2015-07-01,France,FR,37.95
+2015-07-01,"Germany, Austria and Luxembourg",DE-AT-LU,35.00
+2015-07-01,Hungary,HU,52.35
+2015-07-01,Italy (north),IT-North,69.87
+2015-07-01,Netherlands,NL,42.17
+2015-07-01,Norway (south),NO2,8.98
+2015-07-01,Slovenia,SI,54.07
+2015-07-01,Sweden (south),SE4,9.19
+2015-07-01,Switzerland,CH,35.98
+2015-08-01,Belgium,BE,42.43
+2015-08-01,Czechia,CZ,32.68
+2015-08-01,Denmark (east),DK2,23.95
+2015-08-01,Denmark (west),DK1,21.91
+2015-08-01,France,FR,32.16
+2015-08-01,"Germany, Austria and Luxembourg",DE-AT-LU,31.61
+2015-08-01,Hungary,HU,42.49
+2015-08-01,Italy (north),IT-North,51.03
+2015-08-01,Netherlands,NL,38.87
+2015-08-01,Norway (south),NO2,11.48
+2015-08-01,Slovenia,SI,42.87
+2015-08-01,Sweden (south),SE4,16.69
+2015-08-01,Switzerland,CH,32.70
+2015-09-01,Belgium,BE,52.50
+2015-09-01,Czechia,CZ,33.40
+2015-09-01,Denmark (east),DK2,25.28
+2015-09-01,Denmark (west),DK1,21.24
+2015-09-01,France,FR,37.45
+2015-09-01,"Germany, Austria and Luxembourg",DE-AT-LU,31.88
+2015-09-01,Hungary,HU,47.61
+2015-09-01,Italy (north),IT-North,49.53
+2015-09-01,Netherlands,NL,39.67
+2015-09-01,Norway (south),NO2,12.94
+2015-09-01,Slovenia,SI,46.46
+2015-09-01,Sweden (south),SE4,21.99
+2015-09-01,Switzerland,CH,36.56
+2015-10-01,Belgium,BE,55.41
+2015-10-01,Czechia,CZ,39.08
+2015-10-01,Denmark (east),DK2,26.77
+2015-10-01,Denmark (west),DK1,26.25
+2015-10-01,France,FR,44.95
+2015-10-01,"Germany, Austria and Luxembourg",DE-AT-LU,39.36
+2015-10-01,Hungary,HU,44.11
+2015-10-01,Italy (north),IT-North,47.54
+2015-10-01,Netherlands,NL,41.43
+2015-10-01,Norway (south),NO2,21.44
+2015-10-01,Slovenia,SI,43.75
+2015-10-01,Sweden (south),SE4,24.75
+2015-10-01,Switzerland,CH,45.52
+2015-11-01,Belgium,BE,43.12
+2015-11-01,Czechia,CZ,35.48
+2015-11-01,Denmark (east),DK2,26.03
+2015-11-01,Denmark (west),DK1,25.18
+2015-11-01,France,FR,41.70
+2015-11-01,"Germany, Austria and Luxembourg",DE-AT-LU,32.39
+2015-11-01,Hungary,HU,41.51
+2015-11-01,Italy (north),IT-North,56.36
+2015-11-01,Netherlands,NL,38.45
+2015-11-01,Norway (south),NO2,24.51
+2015-11-01,Slovenia,SI,45.56
+2015-11-01,Sweden (south),SE4,26.11
+2015-11-01,Switzerland,CH,48.17
+2015-12-01,Belgium,BE,35.94
+2015-12-01,Czechia,CZ,28.76
+2015-12-01,Denmark (east),DK2,19.63
+2015-12-01,Denmark (west),DK1,18.92
+2015-12-01,France,FR,35.13
+2015-12-01,"Germany, Austria and Luxembourg",DE-AT-LU,27.78
+2015-12-01,Hungary,HU,42.27
+2015-12-01,Italy (north),IT-North,56.18
+2015-12-01,Netherlands,NL,33.73
+2015-12-01,Norway (south),NO2,17.59
+2015-12-01,Slovenia,SI,44.18
+2015-12-01,Sweden (south),SE4,19.71
+2015-12-01,Switzerland,CH,52.24
+2016-01-01,Belgium,BE,32.61
+2016-01-01,Czechia,CZ,31.89
+2016-01-01,Denmark (east),DK2,30.84
+2016-01-01,Denmark (west),DK1,25.10
+2016-01-01,France,FR,33.60
+2016-01-01,"Germany, Austria and Luxembourg",DE-AT-LU,29.04
+2016-01-01,Hungary,HU,43.10
+2016-01-01,Italy (north),IT-North,47.87
+2016-01-01,Netherlands,NL,31.57
+2016-01-01,Norway (south),NO2,25.82
+2016-01-01,Slovenia,SI,43.19
+2016-01-01,Sweden (south),SE4,30.99
+2016-01-01,Switzerland,CH,45.98
+2016-02-01,Belgium,BE,25.39
+2016-02-01,Czechia,CZ,23.37
+2016-02-01,Denmark (east),DK2,19.33
+2016-02-01,Denmark (west),DK1,18.40
+2016-02-01,France,FR,25.53
+2016-02-01,"Germany, Austria and Luxembourg",DE-AT-LU,21.99
+2016-02-01,Hungary,HU,26.42
+2016-02-01,Italy (north),IT-North,37.25
+2016-02-01,Netherlands,NL,25.19
+2016-02-01,Norway (south),NO2,19.19
+2016-02-01,Slovenia,SI,27.21
+2016-02-01,Sweden (south),SE4,19.88
+2016-02-01,Switzerland,CH,34.18
+2016-03-01,Belgium,BE,27.13
+2016-03-01,Czechia,CZ,23.72
+2016-03-01,Denmark (east),DK2,21.98
+2016-03-01,Denmark (west),DK1,20.97
+2016-03-01,France,FR,27.10
+2016-03-01,"Germany, Austria and Luxembourg",DE-AT-LU,24.31
+2016-03-01,Hungary,HU,25.84
+2016-03-01,Italy (north),IT-North,35.15
+2016-03-01,Netherlands,NL,26.15
+2016-03-01,Norway (south),NO2,21.42
+2016-03-01,Slovenia,SI,26.34
+2016-03-01,Sweden (south),SE4,22.33
+2016-03-01,Switzerland,CH,29.21
+2016-04-01,Belgium,BE,25.43
+2016-04-01,Czechia,CZ,24.70
+2016-04-01,Denmark (east),DK2,22.17
+2016-04-01,Denmark (west),DK1,21.99
+2016-04-01,France,FR,25.48
+2016-04-01,"Germany, Austria and Luxembourg",DE-AT-LU,24.21
+2016-04-01,Hungary,HU,29.18
+2016-04-01,Italy (north),IT-North,30.84
+2016-04-01,Netherlands,NL,25.32
+2016-04-01,Norway (south),NO2,21.88
+2016-04-01,Slovenia,SI,28.39
+2016-04-01,Sweden (south),SE4,22.17
+2016-04-01,Switzerland,CH,25.26
+2016-05-01,Belgium,BE,25.37
+2016-05-01,Czechia,CZ,24.35
+2016-05-01,Denmark (east),DK2,24.47
+2016-05-01,Denmark (west),DK1,23.39
+2016-05-01,France,FR,24.27
+2016-05-01,"Germany, Austria and Luxembourg",DE-AT-LU,22.54
+2016-05-01,Hungary,HU,27.16
+2016-05-01,Italy (north),IT-North,31.64
+2016-05-01,Netherlands,NL,27.19
+2016-05-01,Norway (south),NO2,22.59
+2016-05-01,Slovenia,SI,26.52
+2016-05-01,Sweden (south),SE4,23.71
+2016-05-01,Switzerland,CH,23.67
+2016-06-01,Belgium,BE,30.69
+2016-06-01,Czechia,CZ,32.14
+2016-06-01,Denmark (east),DK2,33.77
+2016-06-01,Denmark (west),DK1,28.50
+2016-06-01,France,FR,28.01
+2016-06-01,"Germany, Austria and Luxembourg",DE-AT-LU,27.69
+2016-06-01,Hungary,HU,32.75
+2016-06-01,Italy (north),IT-North,32.59
+2016-06-01,Netherlands,NL,32.59
+2016-06-01,Norway (south),NO2,24.08
+2016-06-01,Slovenia,SI,31.91
+2016-06-01,Sweden (south),SE4,33.75
+2016-06-01,Switzerland,CH,27.73
+2016-07-01,Belgium,BE,31.33
+2016-07-01,Czechia,CZ,29.49
+2016-07-01,Denmark (east),DK2,29.04
+2016-07-01,Denmark (west),DK1,26.75
+2016-07-01,France,FR,30.11
+2016-07-01,"Germany, Austria and Luxembourg",DE-AT-LU,27.19
+2016-07-01,Hungary,HU,35.18
+2016-07-01,Italy (north),IT-North,42.22
+2016-07-01,Netherlands,NL,33.08
+2016-07-01,Norway (south),NO2,23.42
+2016-07-01,Slovenia,SI,36.10
+2016-07-01,Sweden (south),SE4,29.03
+2016-07-01,Switzerland,CH,28.17
+2016-08-01,Belgium,BE,28.90
+2016-08-01,Czechia,CZ,27.63
+2016-08-01,Denmark (east),DK2,30.43
+2016-08-01,Denmark (west),DK1,27.35
+2016-08-01,France,FR,29.69
+2016-08-01,"Germany, Austria and Luxembourg",DE-AT-LU,27.18
+2016-08-01,Hungary,HU,33.00
+2016-08-01,Italy (north),IT-North,35.84
+2016-08-01,Netherlands,NL,28.36
+2016-08-01,Norway (south),NO2,21.60
+2016-08-01,Slovenia,SI,32.73
+2016-08-01,Sweden (south),SE4,30.51
+2016-08-01,Switzerland,CH,29.38
+2016-09-01,Belgium,BE,37.69
+2016-09-01,Czechia,CZ,33.41
+2016-09-01,Denmark (east),DK2,31.18
+2016-09-01,Denmark (west),DK1,28.77
+2016-09-01,France,FR,37.19
+2016-09-01,"Germany, Austria and Luxembourg",DE-AT-LU,30.49
+2016-09-01,Hungary,HU,36.45
+2016-09-01,Italy (north),IT-North,42.57
+2016-09-01,Netherlands,NL,32.85
+2016-09-01,Norway (south),NO2,23.27
+2016-09-01,Slovenia,SI,37.24
+2016-09-01,Sweden (south),SE4,29.61
+2016-09-01,Switzerland,CH,35.84
+2016-10-01,Belgium,BE,57.17
+2016-10-01,Czechia,CZ,43.42
+2016-10-01,Denmark (east),DK2,36.65
+2016-10-01,Denmark (west),DK1,33.20
+2016-10-01,France,FR,55.14
+2016-10-01,"Germany, Austria and Luxembourg",DE-AT-LU,37.13
+2016-10-01,Hungary,HU,45.60
+2016-10-01,Italy (north),IT-North,56.26
+2016-10-01,Netherlands,NL,38.00
+2016-10-01,Norway (south),NO2,30.77
+2016-10-01,Slovenia,SI,45.83
+2016-10-01,Sweden (south),SE4,36.63
+2016-10-01,Switzerland,CH,55.88
+2016-11-01,Belgium,BE,62.27
+2016-11-01,Czechia,CZ,40.02
+2016-11-01,Denmark (east),DK2,41.07
+2016-11-01,Denmark (west),DK1,37.00
+2016-11-01,France,FR,65.14
+2016-11-01,"Germany, Austria and Luxembourg",DE-AT-LU,38.22
+2016-11-01,Hungary,HU,40.64
+2016-11-01,Italy (north),IT-North,61.16
+2016-11-01,Netherlands,NL,42.85
+2016-11-01,Norway (south),NO2,36.70
+2016-11-01,Slovenia,SI,41.75
+2016-11-01,Sweden (south),SE4,41.09
+2016-11-01,Switzerland,CH,60.66
+2016-12-01,Belgium,BE,54.96
+2016-12-01,Czechia,CZ,39.32
+2016-12-01,Denmark (east),DK2,31.52
+2016-12-01,Denmark (west),DK1,28.40
+2016-12-01,France,FR,59.26
+2016-12-01,"Germany, Austria and Luxembourg",DE-AT-LU,37.48
+2016-12-01,Hungary,HU,49.13
+2016-12-01,Italy (north),IT-North,58.19
+2016-12-01,Netherlands,NL,43.49
+2016-12-01,Norway (south),NO2,30.84
+2016-12-01,Slovenia,SI,49.54
+2016-12-01,Sweden (south),SE4,34.30
+2016-12-01,Switzerland,CH,58.26
+2017-01-01,Belgium,BE,72.65
+2017-01-01,Czechia,CZ,54.27
+2017-01-01,Denmark (east),DK2,33.55
+2017-01-01,Denmark (west),DK1,31.00
+2017-01-01,France,FR,78.00
+2017-01-01,"Germany, Austria and Luxembourg",DE-AT-LU,52.37
+2017-01-01,Hungary,HU,81.25
+2017-01-01,Italy (north),IT-North,78.19
+2017-01-01,Netherlands,NL,50.77
+2017-01-01,Norway (south),NO2,30.26
+2017-01-01,Slovenia,SI,76.80
+2017-01-01,Sweden (south),SE4,33.99
+2017-01-01,Switzerland,CH,76.87
+2017-02-01,Belgium,BE,47.57
+2017-02-01,Czechia,CZ,40.62
+2017-02-01,Denmark (east),DK2,32.61
+2017-02-01,Denmark (west),DK1,29.86
+2017-02-01,France,FR,51.16
+2017-02-01,"Germany, Austria and Luxembourg",DE-AT-LU,39.70
+2017-02-01,Hungary,HU,55.59
+2017-02-01,Italy (north),IT-North,56.35
+2017-02-01,Netherlands,NL,43.06
+2017-02-01,Norway (south),NO2,31.67
+2017-02-01,Slovenia,SI,53.14
+2017-02-01,Sweden (south),SE4,34.19
+2017-02-01,Switzerland,CH,55.18
+2017-03-01,Belgium,BE,34.47
+2017-03-01,Czechia,CZ,31.67
+2017-03-01,Denmark (east),DK2,29.76
+2017-03-01,Denmark (west),DK1,29.22
+2017-03-01,France,FR,35.42
+2017-03-01,"Germany, Austria and Luxembourg",DE-AT-LU,31.70
+2017-03-01,Hungary,HU,37.91
+2017-03-01,Italy (north),IT-North,44.04
+2017-03-01,Netherlands,NL,34.53
+2017-03-01,Norway (south),NO2,30.91
+2017-03-01,Slovenia,SI,37.19
+2017-03-01,Sweden (south),SE4,30.59
+2017-03-01,Switzerland,CH,36.91
+2017-04-01,Belgium,BE,37.31
+2017-04-01,Czechia,CZ,29.77
+2017-04-01,Denmark (east),DK2,28.90
+2017-04-01,Denmark (west),DK1,27.34
+2017-04-01,France,FR,34.77
+2017-04-01,"Germany, Austria and Luxembourg",DE-AT-LU,28.87
+2017-04-01,Hungary,HU,39.67
+2017-04-01,Italy (north),IT-North,42.00
+2017-04-01,Netherlands,NL,35.37
+2017-04-01,Norway (south),NO2,29.42
+2017-04-01,Slovenia,SI,38.34
+2017-04-01,Sweden (south),SE4,29.30
+2017-04-01,Switzerland,CH,33.60
+2017-05-01,Belgium,BE,37.22
+2017-05-01,Czechia,CZ,33.47
+2017-05-01,Denmark (east),DK2,29.61
+2017-05-01,Denmark (west),DK1,29.24
+2017-05-01,France,FR,34.23
+2017-05-01,"Germany, Austria and Luxembourg",DE-AT-LU,30.46
+2017-05-01,Hungary,HU,42.71
+2017-05-01,Italy (north),IT-North,41.51
+2017-05-01,Netherlands,NL,35.06
+2017-05-01,Norway (south),NO2,27.99
+2017-05-01,Slovenia,SI,40.07
+2017-05-01,Sweden (south),SE4,29.70
+2017-05-01,Switzerland,CH,33.85
+2017-06-01,Belgium,BE,32.66
+2017-06-01,Czechia,CZ,34.88
+2017-06-01,Denmark (east),DK2,29.04
+2017-06-01,Denmark (west),DK1,28.13
+2017-06-01,France,FR,32.70
+2017-06-01,"Germany, Austria and Luxembourg",DE-AT-LU,30.00
+2017-06-01,Hungary,HU,43.92
+2017-06-01,Italy (north),IT-North,48.08
+2017-06-01,Netherlands,NL,33.24
+2017-06-01,Norway (south),NO2,23.52
+2017-06-01,Slovenia,SI,44.25
+2017-06-01,Sweden (south),SE4,28.01
+2017-06-01,Switzerland,CH,32.13
+2017-07-01,Belgium,BE,33.60
+2017-07-01,Czechia,CZ,40.25
+2017-07-01,Denmark (east),DK2,31.94
+2017-07-01,Denmark (west),DK1,31.57
+2017-07-01,France,FR,34.64
+2017-07-01,"Germany, Austria and Luxembourg",DE-AT-LU,33.01
+2017-07-01,Hungary,HU,51.86
+2017-07-01,Italy (north),IT-North,49.94
+2017-07-01,Netherlands,NL,34.52
+2017-07-01,Norway (south),NO2,26.18
+2017-07-01,Slovenia,SI,50.00
+2017-07-01,Sweden (south),SE4,30.88
+2017-07-01,Switzerland,CH,34.27
+2017-08-01,Belgium,BE,31.78
+2017-08-01,Czechia,CZ,34.10
+2017-08-01,Denmark (east),DK2,34.30
+2017-08-01,Denmark (west),DK1,32.75
+2017-08-01,France,FR,32.01
+2017-08-01,"Germany, Austria and Luxembourg",DE-AT-LU,30.85
+2017-08-01,Hungary,HU,58.31
+2017-08-01,Italy (north),IT-North,55.38
+2017-08-01,Netherlands,NL,33.05
+2017-08-01,Norway (south),NO2,26.68
+2017-08-01,Slovenia,SI,57.45
+2017-08-01,Sweden (south),SE4,33.91
+2017-08-01,Switzerland,CH,32.05
+2017-09-01,Belgium,BE,37.18
+2017-09-01,Czechia,CZ,34.75
+2017-09-01,Denmark (east),DK2,38.49
+2017-09-01,Denmark (west),DK1,33.77
+2017-09-01,France,FR,36.95
+2017-09-01,"Germany, Austria and Luxembourg",DE-AT-LU,34.35
+2017-09-01,Hungary,HU,42.88
+2017-09-01,Italy (north),IT-North,48.72
+2017-09-01,Netherlands,NL,38.76
+2017-09-01,Norway (south),NO2,30.10
+2017-09-01,Slovenia,SI,41.99
+2017-09-01,Sweden (south),SE4,36.93
+2017-09-01,Switzerland,CH,37.26
+2017-10-01,Belgium,BE,48.99
+2017-10-01,Czechia,CZ,30.33
+2017-10-01,Denmark (east),DK2,31.69
+2017-10-01,Denmark (west),DK1,27.46
+2017-10-01,France,FR,49.68
+2017-10-01,"Germany, Austria and Luxembourg",DE-AT-LU,28.25
+2017-10-01,Hungary,HU,49.70
+2017-10-01,Italy (north),IT-North,54.94
+2017-10-01,Netherlands,NL,39.87
+2017-10-01,Norway (south),NO2,27.14
+2017-10-01,Slovenia,SI,50.51
+2017-10-01,Sweden (south),SE4,32.21
+2017-10-01,Switzerland,CH,52.68
+2017-11-01,Belgium,BE,66.60
+2017-11-01,Czechia,CZ,40.71
+2017-11-01,Denmark (east),DK2,34.68
+2017-11-01,Denmark (west),DK1,33.01
+2017-11-01,France,FR,63.43
+2017-11-01,"Germany, Austria and Luxembourg",DE-AT-LU,40.37
+2017-11-01,Hungary,HU,60.46
+2017-11-01,Italy (north),IT-North,67.78
+2017-11-01,Netherlands,NL,47.27
+2017-11-01,Norway (south),NO2,31.28
+2017-11-01,Slovenia,SI,59.83
+2017-11-01,Sweden (south),SE4,34.60
+2017-11-01,Switzerland,CH,65.00
+2017-12-01,Belgium,BE,55.09
+2017-12-01,Czechia,CZ,32.81
+2017-12-01,Denmark (east),DK2,29.18
+2017-12-01,Denmark (west),DK1,27.71
+2017-12-01,France,FR,56.77
+2017-12-01,"Germany, Austria and Luxembourg",DE-AT-LU,30.77
+2017-12-01,Hungary,HU,40.02
+2017-12-01,Italy (north),IT-North,65.79
+2017-12-01,Netherlands,NL,46.48
+2017-12-01,Norway (south),NO2,31.07
+2017-12-01,Slovenia,SI,44.63
+2017-12-01,Sweden (south),SE4,32.04
+2017-12-01,Switzerland,CH,62.58
+2018-01-01,Belgium,BE,36.78
+2018-01-01,Czechia,CZ,33.08
+2018-01-01,Denmark (east),DK2,31.57
+2018-01-01,Denmark (west),DK1,30.76
+2018-01-01,France,FR,34.95
+2018-01-01,"Germany, Austria and Luxembourg",DE-AT-LU,29.46
+2018-01-01,Hungary,HU,36.28
+2018-01-01,Italy (north),IT-North,48.25
+2018-01-01,Netherlands,NL,38.79
+2018-01-01,Norway (south),NO2,32.26
+2018-01-01,Slovenia,SI,37.92
+2018-01-01,Sweden (south),SE4,32.88
+2018-01-01,Switzerland,CH,43.81
+2018-02-01,Belgium,BE,47.35
+2018-02-01,Czechia,CZ,40.99
+2018-02-01,Denmark (east),DK2,40.08
+2018-02-01,Denmark (west),DK1,37.84
+2018-02-01,France,FR,48.70
+2018-02-01,"Germany, Austria and Luxembourg",DE-AT-LU,40.12
+2018-02-01,Hungary,HU,41.65
+2018-02-01,Italy (north),IT-North,56.82
+2018-02-01,Netherlands,NL,44.56
+2018-02-01,Norway (south),NO2,38.23
+2018-02-01,Slovenia,SI,43.30
+2018-02-01,Sweden (south),SE4,40.71
+2018-02-01,Switzerland,CH,52.93
+2018-03-01,Belgium,BE,50.74
+2018-03-01,Czechia,CZ,37.77
+2018-03-01,Denmark (east),DK2,42.93
+2018-03-01,Denmark (west),DK1,37.96
+2018-03-01,France,FR,48.26
+2018-03-01,"Germany, Austria and Luxembourg",DE-AT-LU,37.36
+2018-03-01,Hungary,HU,40.44
+2018-03-01,Italy (north),IT-North,58.08
+2018-03-01,Netherlands,NL,51.82
+2018-03-01,Norway (south),NO2,41.89
+2018-03-01,Slovenia,SI,42.40
+2018-03-01,Sweden (south),SE4,44.96
+2018-03-01,Switzerland,CH,53.28
+2018-04-01,Belgium,BE,37.78
+2018-04-01,Czechia,CZ,31.89
+2018-04-01,Denmark (east),DK2,36.15
+2018-04-01,Denmark (west),DK1,35.93
+2018-04-01,France,FR,33.60
+2018-04-01,"Germany, Austria and Luxembourg",DE-AT-LU,32.06
+2018-04-01,Hungary,HU,31.92
+2018-04-01,Italy (north),IT-North,48.52
+2018-04-01,Netherlands,NL,39.74
+2018-04-01,Norway (south),NO2,38.57
+2018-04-01,Slovenia,SI,32.24
+2018-04-01,Sweden (south),SE4,38.93
+2018-04-01,Switzerland,CH,34.16
+2018-05-01,Belgium,BE,44.51
+2018-05-01,Czechia,CZ,34.44
+2018-05-01,Denmark (east),DK2,37.93
+2018-05-01,Denmark (west),DK1,34.95
+2018-05-01,France,FR,34.42
+2018-05-01,"Germany, Austria and Luxembourg",DE-AT-LU,33.54
+2018-05-01,Hungary,HU,42.17
+2018-05-01,Italy (north),IT-North,51.67
+2018-05-01,Netherlands,NL,47.05
+2018-05-01,Norway (south),NO2,32.98
+2018-05-01,Slovenia,SI,40.73
+2018-05-01,Sweden (south),SE4,35.75
+2018-05-01,Switzerland,CH,33.11
+2018-06-01,Belgium,BE,49.95
+2018-06-01,Czechia,CZ,44.04
+2018-06-01,Denmark (east),DK2,48.69
+2018-06-01,Denmark (west),DK1,44.89
+2018-06-01,France,FR,42.32
+2018-06-01,"Germany, Austria and Luxembourg",DE-AT-LU,42.42
+2018-06-01,Hungary,HU,51.27
+2018-06-01,Italy (north),IT-North,55.35
+2018-06-01,Netherlands,NL,51.37
+2018-06-01,Norway (south),NO2,44.59
+2018-06-01,Slovenia,SI,50.71
+2018-06-01,Sweden (south),SE4,46.61
+2018-06-01,Switzerland,CH,43.15
+2018-07-01,Belgium,BE,52.94
+2018-07-01,Czechia,CZ,49.69
+2018-07-01,Denmark (east),DK2,53.37
+2018-07-01,Denmark (west),DK1,52.14
+2018-07-01,France,FR,51.41
+2018-07-01,"Germany, Austria and Luxembourg",DE-AT-LU,49.54
+2018-07-01,Hungary,HU,50.95
+2018-07-01,Italy (north),IT-North,61.01
+2018-07-01,Netherlands,NL,53.29
+2018-07-01,Norway (south),NO2,51.50
+2018-07-01,Slovenia,SI,51.48
+2018-07-01,Sweden (south),SE4,53.21
+2018-07-01,Switzerland,CH,50.51
+2018-08-01,Belgium,BE,60.67
+2018-08-01,Czechia,CZ,57.72
+2018-08-01,Denmark (east),DK2,56.84
+2018-08-01,Denmark (west),DK1,55.69
+2018-08-01,France,FR,58.40
+2018-08-01,"Germany, Austria and Luxembourg",DE-AT-LU,56.19
+2018-08-01,Hungary,HU,60.45
+2018-08-01,Italy (north),IT-North,65.43
+2018-08-01,Netherlands,NL,57.99
+2018-08-01,Norway (south),NO2,50.69
+2018-08-01,Slovenia,SI,60.83
+2018-08-01,Sweden (south),SE4,55.85
+2018-08-01,Switzerland,CH,58.14
+2018-09-01,Belgium,BE,68.77
+2018-09-01,Czechia,CZ,55.89
+2018-09-01,Denmark (east),DK2,51.79
+2018-09-01,Denmark (west),DK1,49.89
+2018-09-01,France,FR,61.97
+2018-09-01,"Germany, Austria and Luxembourg",DE-AT-LU,54.83
+2018-09-01,Hungary,HU,62.94
+2018-09-01,Italy (north),IT-North,76.53
+2018-09-01,Netherlands,NL,63.32
+2018-09-01,Norway (south),NO2,46.40
+2018-09-01,Slovenia,SI,64.13
+2018-09-01,Sweden (south),SE4,50.43
+2018-09-01,Switzerland,CH,61.53
+2018-10-01,Austria,AT,61.66
+2018-10-01,Belgium,BE,76.00
+2018-10-01,Czechia,CZ,56.16
+2018-10-01,Denmark (east),DK2,50.90
+2018-10-01,Denmark (west),DK1,47.48
+2018-10-01,France,FR,65.63
+2018-10-01,Germany and Luxembourg,DE-LU,53.11
+2018-10-01,Hungary,HU,64.47
+2018-10-01,Italy (north),IT-North,75.26
+2018-10-01,Netherlands,NL,59.94
+2018-10-01,Norway (south),NO2,41.77
+2018-10-01,Slovenia,SI,64.06
+2018-10-01,Sweden (south),SE4,51.19
+2018-10-01,Switzerland,CH,72.95
+2018-11-01,Austria,AT,61.82
+2018-11-01,Belgium,BE,77.75
+2018-11-01,Czechia,CZ,58.61
+2018-11-01,Denmark (east),DK2,54.68
+2018-11-01,Denmark (west),DK1,54.04
+2018-11-01,France,FR,67.80
+2018-11-01,Germany and Luxembourg,DE-LU,56.68
+2018-11-01,Hungary,HU,63.65
+2018-11-01,Italy (north),IT-North,66.88
+2018-11-01,Netherlands,NL,62.28
+2018-11-01,Norway (south),NO2,48.01
+2018-11-01,Slovenia,SI,63.06
+2018-11-01,Sweden (south),SE4,53.93
+2018-11-01,Switzerland,CH,65.18
+2018-12-01,Austria,AT,56.35
+2018-12-01,Belgium,BE,59.65
+2018-12-01,Czechia,CZ,51.74
+2018-12-01,Denmark (east),DK2,49.11
+2018-12-01,Denmark (west),DK1,46.70
+2018-12-01,France,FR,54.90
+2018-12-01,Germany and Luxembourg,DE-LU,48.13
+2018-12-01,Hungary,HU,65.07
+2018-12-01,Italy (north),IT-North,64.48
+2018-12-01,Netherlands,NL,59.63
+2018-12-01,Norway (south),NO2,51.77
+2018-12-01,Slovenia,SI,62.46
+2018-12-01,Sweden (south),SE4,51.46
+2018-12-01,Switzerland,CH,57.70
+2019-01-01,Austria,AT,56.01
+2019-01-01,Belgium,BE,60.50
+2019-01-01,Czechia,CZ,55.34
+2019-01-01,Denmark (east),DK2,51.66
+2019-01-01,Denmark (west),DK1,50.30
+2019-01-01,France,FR,61.16
+2019-01-01,Germany and Luxembourg,DE-LU,49.39
+2019-01-01,Hungary,HU,73.23
+2019-01-01,Italy (north),IT-North,67.61
+2019-01-01,Netherlands,NL,58.33
+2019-01-01,Norway (south),NO2,55.56
+2019-01-01,Slovenia,SI,68.76
+2019-01-01,Sweden (south),SE4,54.91
+2019-01-01,Switzerland,CH,62.33
+2019-02-01,Austria,AT,46.04
+2019-02-01,Belgium,BE,47.58
+2019-02-01,Czechia,CZ,45.11
+2019-02-01,Denmark (east),DK2,43.93
+2019-02-01,Denmark (west),DK1,42.81
+2019-02-01,France,FR,46.62
+2019-02-01,Germany and Luxembourg,DE-LU,42.82
+2019-02-01,Hungary,HU,49.56
+2019-02-01,Italy (north),IT-North,57.28
+2019-02-01,Netherlands,NL,46.86
+2019-02-01,Norway (south),NO2,46.28
+2019-02-01,Slovenia,SI,49.70
+2019-02-01,Sweden (south),SE4,46.09
+2019-02-01,Switzerland,CH,48.76
+2019-03-01,Austria,AT,33.08
+2019-03-01,Belgium,BE,37.63
+2019-03-01,Czechia,CZ,33.05
+2019-03-01,Denmark (east),DK2,35.64
+2019-03-01,Denmark (west),DK1,33.59
+2019-03-01,France,FR,33.86
+2019-03-01,Germany and Luxembourg,DE-LU,30.63
+2019-03-01,Hungary,HU,39.72
+2019-03-01,Italy (north),IT-North,53.57
+2019-03-01,Netherlands,NL,40.52
+2019-03-01,Norway (south),NO2,42.02
+2019-03-01,Slovenia,SI,39.59
+2019-03-01,Sweden (south),SE4,39.54
+2019-03-01,Switzerland,CH,35.78
+2019-04-01,Austria,AT,37.73
+2019-04-01,Belgium,BE,37.91
+2019-04-01,Czechia,CZ,38.00
+2019-04-01,Denmark (east),DK2,39.89
+2019-04-01,Denmark (west),DK1,39.07
+2019-04-01,France,FR,38.08
+2019-04-01,Germany and Luxembourg,DE-LU,36.96
+2019-04-01,Hungary,HU,46.47
+2019-04-01,Italy (north),IT-North,53.32
+2019-04-01,Netherlands,NL,40.82
+2019-04-01,Norway (south),NO2,41.34
+2019-04-01,Slovenia,SI,45.61
+2019-04-01,Sweden (south),SE4,39.92
+2019-04-01,Switzerland,CH,38.66
+2019-05-01,Austria,AT,37.93
+2019-05-01,Belgium,BE,38.01
+2019-05-01,Czechia,CZ,37.87
+2019-05-01,Denmark (east),DK2,38.15
+2019-05-01,Denmark (west),DK1,37.43
+2019-05-01,France,FR,37.21
+2019-05-01,Germany and Luxembourg,DE-LU,37.84
+2019-05-01,Hungary,HU,42.12
+2019-05-01,Italy (north),IT-North,49.68
+2019-05-01,Netherlands,NL,40.20
+2019-05-01,Norway (south),NO2,39.46
+2019-05-01,Slovenia,SI,41.32
+2019-05-01,Sweden (south),SE4,36.03
+2019-05-01,Switzerland,CH,38.07
+2019-06-01,Austria,AT,34.60
+2019-06-01,Belgium,BE,27.50
+2019-06-01,Czechia,CZ,33.86
+2019-06-01,Denmark (east),DK2,33.62
+2019-06-01,Denmark (west),DK1,32.88
+2019-06-01,France,FR,29.26
+2019-06-01,Germany and Luxembourg,DE-LU,32.52
+2019-06-01,Hungary,HU,41.31
+2019-06-01,Italy (north),IT-North,44.81
+2019-06-01,Netherlands,NL,36.24
+2019-06-01,Norway (south),NO2,30.21
+2019-06-01,Slovenia,SI,39.97
+2019-06-01,Sweden (south),SE4,27.71
+2019-06-01,Switzerland,CH,31.87
+2019-07-01,Austria,AT,40.05
+2019-07-01,Belgium,BE,37.73
+2019-07-01,Czechia,CZ,42.02
+2019-07-01,Denmark (east),DK2,39.00
+2019-07-01,Denmark (west),DK1,38.82
+2019-07-01,France,FR,37.66
+2019-07-01,Germany and Luxembourg,DE-LU,39.69
+2019-07-01,Hungary,HU,54.95
+2019-07-01,Italy (north),IT-North,50.65
+2019-07-01,Netherlands,NL,39.59
+2019-07-01,Norway (south),NO2,34.99
+2019-07-01,Slovenia,SI,51.25
+2019-07-01,Sweden (south),SE4,37.34
+2019-07-01,Switzerland,CH,37.88
+2019-08-01,Austria,AT,37.71
+2019-08-01,Belgium,BE,33.72
+2019-08-01,Czechia,CZ,39.79
+2019-08-01,Denmark (east),DK2,39.49
+2019-08-01,Denmark (west),DK1,37.87
+2019-08-01,France,FR,33.39
+2019-08-01,Germany and Luxembourg,DE-LU,36.85
+2019-08-01,Hungary,HU,58.69
+2019-08-01,Italy (north),IT-North,45.23
+2019-08-01,Netherlands,NL,37.44
+2019-08-01,Norway (south),NO2,34.73
+2019-08-01,Slovenia,SI,54.59
+2019-08-01,Sweden (south),SE4,38.64
+2019-08-01,Switzerland,CH,33.87
+2019-09-01,Austria,AT,38.04
+2019-09-01,Belgium,BE,33.57
+2019-09-01,Czechia,CZ,39.72
+2019-09-01,Denmark (east),DK2,37.32
+2019-09-01,Denmark (west),DK1,35.38
+2019-09-01,France,FR,35.54
+2019-09-01,Germany and Luxembourg,DE-LU,35.75
+2019-09-01,Hungary,HU,55.70
+2019-09-01,Italy (north),IT-North,50.69
+2019-09-01,Netherlands,NL,36.57
+2019-09-01,Norway (south),NO2,30.04
+2019-09-01,Slovenia,SI,55.33
+2019-09-01,Sweden (south),SE4,36.56
+2019-09-01,Switzerland,CH,37.43
+2019-10-01,Austria,AT,38.98
+2019-10-01,Belgium,BE,37.60
+2019-10-01,Czechia,CZ,38.72
+2019-10-01,Denmark (east),DK2,41.50
+2019-10-01,Denmark (west),DK1,38.26
+2019-10-01,France,FR,38.60
+2019-10-01,Germany and Luxembourg,DE-LU,36.94
+2019-10-01,Hungary,HU,56.96
+2019-10-01,Italy (north),IT-North,52.14
+2019-10-01,Netherlands,NL,37.94
+2019-10-01,Norway (south),NO2,36.70
+2019-10-01,Slovenia,SI,55.22
+2019-10-01,Sweden (south),SE4,42.09
+2019-10-01,Switzerland,CH,39.97
+2019-11-01,Austria,AT,42.74
+2019-11-01,Belgium,BE,44.40
+2019-11-01,Czechia,CZ,41.98
+2019-11-01,Denmark (east),DK2,42.70
+2019-11-01,Denmark (west),DK1,41.75
+2019-11-01,France,FR,45.94
+2019-11-01,Germany and Luxembourg,DE-LU,41.00
+2019-11-01,Hungary,HU,43.93
+2019-11-01,Italy (north),IT-North,48.06
+2019-11-01,Netherlands,NL,42.71
+2019-11-01,Norway (south),NO2,42.21
+2019-11-01,Slovenia,SI,43.84
+2019-11-01,Sweden (south),SE4,42.31
+2019-11-01,Switzerland,CH,45.94
+2019-12-01,Austria,AT,38.11
+2019-12-01,Belgium,BE,36.36
+2019-12-01,Czechia,CZ,37.27
+2019-12-01,Denmark (east),DK2,35.35
+2019-12-01,Denmark (west),DK1,34.04
+2019-12-01,France,FR,36.46
+2019-12-01,Germany and Luxembourg,DE-LU,31.97
+2019-12-01,Hungary,HU,41.08
+2019-12-01,Italy (north),IT-North,42.28
+2019-12-01,Netherlands,NL,37.39
+2019-12-01,Norway (south),NO2,37.91
+2019-12-01,Poland,PL,44.56
+2019-12-01,Slovenia,SI,39.51
+2019-12-01,Sweden (south),SE4,36.70
+2019-12-01,Switzerland,CH,40.85
+2020-01-01,Austria,AT,40.70
+2020-01-01,Belgium,BE,37.88
+2020-01-01,Czechia,CZ,41.81
+2020-01-01,Denmark (east),DK2,27.39
+2020-01-01,Denmark (west),DK1,24.99
+2020-01-01,France,FR,38.01
+2020-01-01,Germany and Luxembourg,DE-LU,35.03
+2020-01-01,Hungary,HU,52.96
+2020-01-01,Italy (north),IT-North,45.89
+2020-01-01,Netherlands,NL,37.10
+2020-01-01,Norway (south),NO2,24.63
+2020-01-01,Poland,PL,44.14
+2020-01-01,Slovenia,SI,50.25
+2020-01-01,Sweden (south),SE4,26.39
+2020-01-01,Switzerland,CH,42.55
+2020-02-01,Austria,AT,29.11
+2020-02-01,Belgium,BE,28.35
+2020-02-01,Czechia,CZ,30.59
+2020-02-01,Denmark (east),DK2,18.82
+2020-02-01,Denmark (west),DK1,17.59
+2020-02-01,France,FR,26.25
+2020-02-01,Germany and Luxembourg,DE-LU,21.92
+2020-02-01,Hungary,HU,39.85
+2020-02-01,Italy (north),IT-North,38.70
+2020-02-01,Netherlands,NL,29.56
+2020-02-01,Norway (south),NO2,12.33
+2020-02-01,Poland,PL,40.90
+2020-02-01,Slovenia,SI,39.29
+2020-02-01,Sweden (south),SE4,18.56
+2020-02-01,Switzerland,CH,34.13
+2020-03-01,Austria,AT,24.60
+2020-03-01,Belgium,BE,24.02
+2020-03-01,Czechia,CZ,25.39
+2020-03-01,Denmark (east),DK2,20.01
+2020-03-01,Denmark (west),DK1,18.26
+2020-03-01,France,FR,23.83
+2020-03-01,Germany and Luxembourg,DE-LU,22.49
+2020-03-01,Hungary,HU,29.77
+2020-03-01,Italy (north),IT-North,31.42
+2020-03-01,Netherlands,NL,24.74
+2020-03-01,Norway (south),NO2,8.01
+2020-03-01,Poland,PL,36.93
+2020-03-01,Slovenia,SI,29.41
+2020-03-01,Sweden (south),SE4,15.97
+2020-03-01,Switzerland,CH,26.14
+2020-04-01,Austria,AT,18.31
+2020-04-01,Belgium,BE,14.72
+2020-04-01,Czechia,CZ,19.28
+2020-04-01,Denmark (east),DK2,17.35
+2020-04-01,Denmark (west),DK1,14.53
+2020-04-01,France,FR,13.45
+2020-04-01,Germany and Luxembourg,DE-LU,17.09
+2020-04-01,Hungary,HU,25.33
+2020-04-01,Italy (north),IT-North,24.46
+2020-04-01,Netherlands,NL,19.01
+2020-04-01,Norway (south),NO2,4.69
+2020-04-01,Poland,PL,33.30
+2020-04-01,Slovenia,SI,23.75
+2020-04-01,Sweden (south),SE4,13.74
+2020-04-01,Switzerland,CH,17.22
+2020-05-01,Austria,AT,17.52
+2020-05-01,Belgium,BE,15.39
+2020-05-01,Czechia,CZ,18.10
+2020-05-01,Denmark (east),DK2,19.04
+2020-05-01,Denmark (west),DK1,16.05
+2020-05-01,France,FR,14.86
+2020-05-01,Germany and Luxembourg,DE-LU,17.60
+2020-05-01,Hungary,HU,23.59
+2020-05-01,Italy (north),IT-North,21.05
+2020-05-01,Netherlands,NL,17.65
+2020-05-01,Norway (south),NO2,7.17
+2020-05-01,Poland,PL,38.53
+2020-05-01,Slovenia,SI,21.24
+2020-05-01,Sweden (south),SE4,14.03
+2020-05-01,Switzerland,CH,16.86
+2020-06-01,Austria,AT,26.54
+2020-06-01,Belgium,BE,25.56
+2020-06-01,Czechia,CZ,26.29
+2020-06-01,Denmark (east),DK2,29.82
+2020-06-01,Denmark (west),DK1,26.28
+2020-06-01,France,FR,25.79
+2020-06-01,Germany and Luxembourg,DE-LU,26.18
+2020-06-01,Hungary,HU,29.97
+2020-06-01,Italy (north),IT-North,27.04
+2020-06-01,Netherlands,NL,26.23
+2020-06-01,Norway (south),NO2,1.46
+2020-06-01,Poland,PL,48.37
+2020-06-01,Slovenia,SI,27.91
+2020-06-01,Sweden (south),SE4,24.21
+2020-06-01,Switzerland,CH,25.65
+2020-07-01,Austria,AT,32.30
+2020-07-01,Belgium,BE,29.84
+2020-07-01,Czechia,CZ,32.76
+2020-07-01,Denmark (east),DK2,25.89
+2020-07-01,Denmark (west),DK1,24.62
+2020-07-01,France,FR,33.41
+2020-07-01,Germany and Luxembourg,DE-LU,30.06
+2020-07-01,Hungary,HU,36.68
+2020-07-01,Italy (north),IT-North,35.96
+2020-07-01,Netherlands,NL,29.35
+2020-07-01,Norway (south),NO2,1.41
+2020-07-01,Poland,PL,48.98
+2020-07-01,Slovenia,SI,35.23
+2020-07-01,Sweden (south),SE4,22.86
+2020-07-01,Switzerland,CH,32.81
+2020-08-01,Austria,AT,35.96
+2020-08-01,Belgium,BE,35.54
+2020-08-01,Czechia,CZ,34.55
+2020-08-01,Denmark (east),DK2,40.92
+2020-08-01,Denmark (west),DK1,34.54
+2020-08-01,France,FR,36.75
+2020-08-01,Germany and Luxembourg,DE-LU,34.86
+2020-08-01,Hungary,HU,37.60
+2020-08-01,Italy (north),IT-North,37.99
+2020-08-01,Netherlands,NL,34.02
+2020-08-01,Norway (south),NO2,3.89
+2020-08-01,Poland,PL,52.28
+2020-08-01,Slovenia,SI,37.59
+2020-08-01,Sweden (south),SE4,40.41
+2020-08-01,Switzerland,CH,35.51
+2020-09-01,Austria,AT,45.55
+2020-09-01,Belgium,BE,44.23
+2020-09-01,Czechia,CZ,44.91
+2020-09-01,Denmark (east),DK2,39.51
+2020-09-01,Denmark (west),DK1,38.54
+2020-09-01,France,FR,47.20
+2020-09-01,Germany and Luxembourg,DE-LU,43.69
+2020-09-01,Hungary,HU,45.74
+2020-09-01,Italy (north),IT-North,47.69
+2020-09-01,Netherlands,NL,42.62
+2020-09-01,Norway (south),NO2,9.58
+2020-09-01,Poland,PL,53.75
+2020-09-01,Slovenia,SI,45.86
+2020-09-01,Sweden (south),SE4,35.65
+2020-09-01,Switzerland,CH,45.90
+2020-10-01,Austria,AT,35.51
+2020-10-01,Belgium,BE,39.39
+2020-10-01,Czechia,CZ,36.38
+2020-10-01,Denmark (east),DK2,26.86
+2020-10-01,Denmark (west),DK1,25.75
+2020-10-01,France,FR,37.89
+2020-10-01,Germany and Luxembourg,DE-LU,33.97
+2020-10-01,Hungary,HU,39.35
+2020-10-01,Italy (north),IT-North,42.01
+2020-10-01,Netherlands,NL,37.11
+2020-10-01,Norway (south),NO2,13.15
+2020-10-01,Poland,PL,52.19
+2020-10-01,Slovenia,SI,38.57
+2020-10-01,Sweden (south),SE4,26.27
+2020-10-01,Switzerland,CH,38.23
+2020-11-01,Austria,AT,41.16
+2020-11-01,Belgium,BE,39.92
+2020-11-01,Czechia,CZ,41.64
+2020-11-01,Denmark (east),DK2,35.71
+2020-11-01,Denmark (west),DK1,23.75
+2020-11-01,France,FR,40.11
+2020-11-01,Germany and Luxembourg,DE-LU,38.79
+2020-11-01,Hungary,HU,48.88
+2020-11-01,Italy (north),IT-North,47.49
+2020-11-01,Netherlands,NL,41.04
+2020-11-01,Norway (south),NO2,4.64
+2020-11-01,Poland,PL,53.54
+2020-11-01,Slovenia,SI,46.91
+2020-11-01,Sweden (south),SE4,34.60
+2020-11-01,Switzerland,CH,41.46
+2020-12-01,Austria,AT,50.17
+2020-12-01,Belgium,BE,47.38
+2020-12-01,Czechia,CZ,51.48
+2020-12-01,Denmark (east),DK2,39.26
+2020-12-01,Denmark (west),DK1,34.51
+2020-12-01,France,FR,48.42
+2020-12-01,Germany and Luxembourg,DE-LU,43.52
+2020-12-01,Hungary,HU,58.18
+2020-12-01,Italy (north),IT-North,53.68
+2020-12-01,Netherlands,NL,48.26
+2020-12-01,Norway (south),NO2,20.18
+2020-12-01,Poland,PL,56.67
+2020-12-01,Slovenia,SI,54.50
+2020-12-01,Sweden (south),SE4,37.32
+2020-12-01,Switzerland,CH,51.36
+2021-01-01,Austria,AT,57.69
+2021-01-01,Belgium,BE,57.46
+2021-01-01,Czechia,CZ,56.16
+2021-01-01,Denmark (east),DK2,50.86
+2021-01-01,Denmark (west),DK1,50.21
+2021-01-01,France,FR,59.48
+2021-01-01,Germany and Luxembourg,DE-LU,52.81
+2021-01-01,Hungary,HU,56.40
+2021-01-01,Italy (north),IT-North,61.47
+2021-01-01,Netherlands,NL,53.63
+2021-01-01,Norway (south),NO2,48.14
+2021-01-01,Poland,PL,54.78
+2021-01-01,Slovenia,SI,57.54
+2021-01-01,Sweden (south),SE4,49.76
+2021-01-01,Switzerland,CH,60.49
+2021-02-01,Austria,AT,50.39
+2021-02-01,Belgium,BE,48.57
+2021-02-01,Czechia,CZ,50.67
+2021-02-01,Denmark (east),DK2,54.55
+2021-02-01,Denmark (west),DK1,47.26
+2021-02-01,France,FR,49.01
+2021-02-01,Germany and Luxembourg,DE-LU,48.70
+2021-02-01,Hungary,HU,50.85
+2021-02-01,Italy (north),IT-North,57.53
+2021-02-01,Netherlands,NL,49.23
+2021-02-01,Norway (south),NO2,47.43
+2021-02-01,Poland,PL,58.88
+2021-02-01,Slovenia,SI,50.37
+2021-02-01,Sweden (south),SE4,53.89
+2021-02-01,Switzerland,CH,53.87
+2021-03-01,Austria,AT,53.65
+2021-03-01,Belgium,BE,46.61
+2021-03-01,Czechia,CZ,53.72
+2021-03-01,Denmark (east),DK2,46.68
+2021-03-01,Denmark (west),DK1,45.11
+2021-03-01,France,FR,50.22
+2021-03-01,Germany and Luxembourg,DE-LU,47.16
+2021-03-01,Hungary,HU,55.04
+2021-03-01,Italy (north),IT-North,60.13
+2021-03-01,Netherlands,NL,48.88
+2021-03-01,Norway (south),NO2,41.46
+2021-03-01,Poland,PL,59.63
+2021-03-01,Slovenia,SI,55.94
+2021-03-01,Sweden (south),SE4,45.13
+2021-03-01,Switzerland,CH,56.17
+2021-04-01,Austria,AT,60.04
+2021-04-01,Belgium,BE,56.99
+2021-04-01,Czechia,CZ,60.24
+2021-04-01,Denmark (east),DK2,47.86
+2021-04-01,Denmark (west),DK1,47.97
+2021-04-01,France,FR,63.10
+2021-04-01,Germany and Luxembourg,DE-LU,53.61
+2021-04-01,Hungary,HU,62.94
+2021-04-01,Italy (north),IT-North,69.06
+2021-04-01,Netherlands,NL,53.83
+2021-04-01,Norway (south),NO2,44.18
+2021-04-01,Poland,PL,59.33
+2021-04-01,Slovenia,SI,64.47
+2021-04-01,Sweden (south),SE4,42.46
+2021-04-01,Switzerland,CH,63.63
+2021-05-01,Austria,AT,54.83
+2021-05-01,Belgium,BE,55.63
+2021-05-01,Czechia,CZ,59.29
+2021-05-01,Denmark (east),DK2,55.21
+2021-05-01,Denmark (west),DK1,54.31
+2021-05-01,France,FR,55.28
+2021-05-01,Germany and Luxembourg,DE-LU,53.35
+2021-05-01,Hungary,HU,59.94
+2021-05-01,Italy (north),IT-North,69.50
+2021-05-01,Netherlands,NL,56.13
+2021-05-01,Norway (south),NO2,48.29
+2021-05-01,Poland,PL,65.64
+2021-05-01,Slovenia,SI,59.89
+2021-05-01,Sweden (south),SE4,47.78
+2021-05-01,Switzerland,CH,57.81
+2021-06-01,Austria,AT,74.29
+2021-06-01,Belgium,BE,74.44
+2021-06-01,Czechia,CZ,75.10
+2021-06-01,Denmark (east),DK2,73.59
+2021-06-01,Denmark (west),DK1,73.72
+2021-06-01,France,FR,73.51
+2021-06-01,Germany and Luxembourg,DE-LU,74.08
+2021-06-01,Hungary,HU,77.90
+2021-06-01,Italy (north),IT-North,82.43
+2021-06-01,Netherlands,NL,76.46
+2021-06-01,Norway (south),NO2,54.05
+2021-06-01,Poland,PL,76.19
+2021-06-01,Slovenia,SI,78.39
+2021-06-01,Sweden (south),SE4,73.05
+2021-06-01,Switzerland,CH,73.57
+2021-07-01,Austria,AT,83.68
+2021-07-01,Belgium,BE,77.42
+2021-07-01,Czechia,CZ,85.07
+2021-07-01,Denmark (east),DK2,81.44
+2021-07-01,Denmark (west),DK1,80.00
+2021-07-01,France,FR,78.37
+2021-07-01,Germany and Luxembourg,DE-LU,81.37
+2021-07-01,Hungary,HU,95.15
+2021-07-01,Italy (north),IT-North,100.41
+2021-07-01,Netherlands,NL,82.58
+2021-07-01,Norway (south),NO2,57.49
+2021-07-01,Poland,PL,82.39
+2021-07-01,Slovenia,SI,93.75
+2021-07-01,Sweden (south),SE4,68.04
+2021-07-01,Switzerland,CH,80.96
+2021-08-01,Austria,AT,82.83
+2021-08-01,Belgium,BE,79.47
+2021-08-01,Czechia,CZ,84.88
+2021-08-01,Denmark (east),DK2,84.36
+2021-08-01,Denmark (west),DK1,82.79
+2021-08-01,France,FR,77.30
+2021-08-01,Germany and Luxembourg,DE-LU,82.70
+2021-08-01,Hungary,HU,109.02
+2021-08-01,Italy (north),IT-North,105.78
+2021-08-01,Netherlands,NL,86.62
+2021-08-01,Norway (south),NO2,71.80
+2021-08-01,Poland,PL,82.31
+2021-08-01,Slovenia,SI,105.46
+2021-08-01,Sweden (south),SE4,83.68
+2021-08-01,Switzerland,CH,82.55
+2021-09-01,Austria,AT,134.65
+2021-09-01,Belgium,BE,136.21
+2021-09-01,Czechia,CZ,129.75
+2021-09-01,Denmark (east),DK2,123.90
+2021-09-01,Denmark (west),DK1,125.36
+2021-09-01,France,FR,135.31
+2021-09-01,Germany and Luxembourg,DE-LU,128.37
+2021-09-01,Hungary,HU,135.10
+2021-09-01,Italy (north),IT-North,158.65
+2021-09-01,Netherlands,NL,136.43
+2021-09-01,Norway (south),NO2,106.33
+2021-09-01,Poland,PL,102.26
+2021-09-01,Slovenia,SI,138.57
+2021-09-01,Sweden (south),SE4,120.59
+2021-09-01,Switzerland,CH,138.04
+2021-10-01,Austria,AT,169.75
+2021-10-01,Belgium,BE,165.24
+2021-10-01,Czechia,CZ,140.57
+2021-10-01,Denmark (east),DK2,106.68
+2021-10-01,Denmark (west),DK1,116.90
+2021-10-01,France,FR,172.45
+2021-10-01,Germany and Luxembourg,DE-LU,139.49
+2021-10-01,Hungary,HU,197.16
+2021-10-01,Italy (north),IT-North,218.56
+2021-10-01,Netherlands,NL,163.67
+2021-10-01,Norway (south),NO2,98.91
+2021-10-01,Poland,PL,103.24
+2021-10-01,Slovenia,SI,202.52
+2021-10-01,Sweden (south),SE4,86.20
+2021-10-01,Switzerland,CH,198.27
+2021-11-01,Austria,AT,206.20
+2021-11-01,Belgium,BE,202.15
+2021-11-01,Czechia,CZ,180.21
+2021-11-01,Denmark (east),DK2,136.38
+2021-11-01,Denmark (west),DK1,141.80
+2021-11-01,France,FR,217.06
+2021-11-01,Germany and Luxembourg,DE-LU,176.15
+2021-11-01,Hungary,HU,215.87
+2021-11-01,Italy (north),IT-North,226.41
+2021-11-01,Netherlands,NL,186.25
+2021-11-01,Norway (south),NO2,106.35
+2021-11-01,Poland,PL,117.71
+2021-11-01,Slovenia,SI,215.83
+2021-11-01,Sweden (south),SE4,111.60
+2021-11-01,Switzerland,CH,226.89
+2021-12-01,Austria,AT,250.14
+2021-12-01,Belgium,BE,245.44
+2021-12-01,Czechia,CZ,228.69
+2021-12-01,Denmark (east),DK2,191.07
+2021-12-01,Denmark (west),DK1,189.35
+2021-12-01,France,FR,274.67
+2021-12-01,Germany and Luxembourg,DE-LU,221.06
+2021-12-01,Hungary,HU,245.81
+2021-12-01,Italy (north),IT-North,286.85
+2021-12-01,Netherlands,NL,237.81
+2021-12-01,Norway (south),NO2,174.30
+2021-12-01,Poland,PL,179.48
+2021-12-01,Slovenia,SI,252.51
+2021-12-01,Sweden (south),SE4,182.21
+2021-12-01,Switzerland,CH,282.29
+2022-01-01,Austria,AT,189.01
+2022-01-01,Belgium,BE,191.40
+2022-01-01,Czechia,CZ,179.57
+2022-01-01,Denmark (east),DK2,111.62
+2022-01-01,Denmark (west),DK1,117.99
+2022-01-01,France,FR,211.42
+2022-01-01,Germany and Luxembourg,DE-LU,167.73
+2022-01-01,Hungary,HU,204.77
+2022-01-01,Italy (north),IT-North,226.88
+2022-01-01,Netherlands,NL,189.10
+2022-01-01,Norway (south),NO2,140.45
+2022-01-01,Poland,PL,143.85
+2022-01-01,Slovenia,SI,206.74
+2022-01-01,Sweden (south),SE4,105.77
+2022-01-01,Switzerland,CH,219.36
+2022-02-01,Austria,AT,167.78
+2022-02-01,Belgium,BE,162.64
+2022-02-01,Czechia,CZ,154.98
+2022-02-01,Denmark (east),DK2,100.29
+2022-02-01,Denmark (west),DK1,113.12
+2022-02-01,France,FR,185.55
+2022-02-01,Germany and Luxembourg,DE-LU,128.80
+2022-02-01,Hungary,HU,194.27
+2022-02-01,Italy (north),IT-North,213.11
+2022-02-01,Netherlands,NL,168.37
+2022-02-01,Norway (south),NO2,119.77
+2022-02-01,Poland,PL,116.83
+2022-02-01,Slovenia,SI,195.30
+2022-02-01,Sweden (south),SE4,79.48
+2022-02-01,Switzerland,CH,208.62
+2022-03-01,Austria,AT,282.90
+2022-03-01,Belgium,BE,265.71
+2022-03-01,Czechia,CZ,260.15
+2022-03-01,Denmark (east),DK2,227.89
+2022-03-01,Denmark (west),DK1,235.78
+2022-03-01,France,FR,295.20
+2022-03-01,Germany and Luxembourg,DE-LU,252.01
+2022-03-01,Hungary,HU,285.58
+2022-03-01,Italy (north),IT-North,311.53
+2022-03-01,Netherlands,NL,261.18
+2022-03-01,Norway (south),NO2,192.27
+2022-03-01,Poland,PL,141.43
+2022-03-01,Slovenia,SI,293.81
+2022-03-01,Sweden (south),SE4,145.78
+2022-03-01,Switzerland,CH,306.05
+2022-04-01,Austria,AT,186.22
+2022-04-01,Belgium,BE,186.59
+2022-04-01,Czechia,CZ,174.09
+2022-04-01,Denmark (east),DK2,152.83
+2022-04-01,Denmark (west),DK1,163.64
+2022-04-01,France,FR,233.10
+2022-04-01,Germany and Luxembourg,DE-LU,165.73
+2022-04-01,Hungary,HU,189.18
+2022-04-01,Italy (north),IT-North,249.85
+2022-04-01,Netherlands,NL,195.20
+2022-04-01,Norway (south),NO2,180.65
+2022-04-01,Poland,PL,124.21
+2022-04-01,Slovenia,SI,192.50
+2022-04-01,Sweden (south),SE4,110.11
+2022-04-01,Switzerland,CH,227.49
+2022-05-01,Austria,AT,184.49
+2022-05-01,Belgium,BE,176.64
+2022-05-01,Czechia,CZ,188.99
+2022-05-01,Denmark (east),DK2,162.66
+2022-05-01,Denmark (west),DK1,171.86
+2022-05-01,France,FR,197.43
+2022-05-01,Germany and Luxembourg,DE-LU,177.48
+2022-05-01,Hungary,HU,204.84
+2022-05-01,Italy (north),IT-North,229.16
+2022-05-01,Netherlands,NL,181.37
+2022-05-01,Norway (south),NO2,163.40
+2022-05-01,Poland,PL,140.49
+2022-05-01,Slovenia,SI,202.03
+2022-05-01,Sweden (south),SE4,132.83
+2022-05-01,Switzerland,CH,197.07
+2022-06-01,Austria,AT,228.29
+2022-06-01,Belgium,BE,219.10
+2022-06-01,Czechia,CZ,224.75
+2022-06-01,Denmark (east),DK2,213.23
+2022-06-01,Denmark (west),DK1,214.43
+2022-06-01,France,FR,248.40
+2022-06-01,Germany and Luxembourg,DE-LU,218.03
+2022-06-01,Hungary,HU,236.79
+2022-06-01,Italy (north),IT-North,273.23
+2022-06-01,Netherlands,NL,210.55
+2022-06-01,Norway (south),NO2,180.94
+2022-06-01,Poland,PL,185.12
+2022-06-01,Slovenia,SI,245.82
+2022-06-01,Sweden (south),SE4,169.95
+2022-06-01,Switzerland,CH,254.85
+2022-07-01,Austria,AT,359.06
+2022-07-01,Belgium,BE,321.33
+2022-07-01,Czechia,CZ,319.45
+2022-07-01,Denmark (east),DK2,233.48
+2022-07-01,Denmark (west),DK1,275.04
+2022-07-01,France,FR,400.87
+2022-07-01,Germany and Luxembourg,DE-LU,315.00
+2022-07-01,Hungary,HU,371.10
+2022-07-01,Italy (north),IT-North,451.40
+2022-07-01,Netherlands,NL,306.60
+2022-07-01,Norway (south),NO2,258.25
+2022-07-01,Poland,PL,220.25
+2022-07-01,Slovenia,SI,374.83
+2022-07-01,Sweden (south),SE4,115.37
+2022-07-01,Switzerland,CH,383.07
+2022-08-01,Austria,AT,493.84
+2022-08-01,Belgium,BE,448.13
+2022-08-01,Czechia,CZ,476.38
+2022-08-01,Denmark (east),DK2,449.77
+2022-08-01,Denmark (west),DK1,456.75
+2022-08-01,France,FR,492.49
+2022-08-01,Germany and Luxembourg,DE-LU,465.18
+2022-08-01,Hungary,HU,495.29
+2022-08-01,Italy (north),IT-North,547.60
+2022-08-01,Netherlands,NL,447.06
+2022-08-01,Norway (south),NO2,442.70
+2022-08-01,Poland,PL,268.69
+2022-08-01,Slovenia,SI,494.01
+2022-08-01,Sweden (south),SE4,289.28
+2022-08-01,Switzerland,CH,487.72
+2022-09-01,Austria,AT,386.41
+2022-09-01,Belgium,BE,346.51
+2022-09-01,Czechia,CZ,365.48
+2022-09-01,Denmark (east),DK2,328.80
+2022-09-01,Denmark (west),DK1,342.82
+2022-09-01,France,FR,394.70
+2022-09-01,Germany and Luxembourg,DE-LU,346.12
+2022-09-01,Hungary,HU,391.35
+2022-09-01,Italy (north),IT-North,436.05
+2022-09-01,Netherlands,NL,341.88
+2022-09-01,Norway (south),NO2,354.72
+2022-09-01,Poland,PL,175.70
+2022-09-01,Slovenia,SI,395.63
+2022-09-01,Sweden (south),SE4,224.46
+2022-09-01,Switzerland,CH,404.75
+2022-10-01,Austria,AT,175.10
+2022-10-01,Belgium,BE,157.39
+2022-10-01,Czechia,CZ,168.02
+2022-10-01,Denmark (east),DK2,136.80
+2022-10-01,Denmark (west),DK1,137.03
+2022-10-01,France,FR,178.88
+2022-10-01,Germany and Luxembourg,DE-LU,152.60
+2022-10-01,Hungary,HU,193.94
+2022-10-01,Italy (north),IT-North,213.03
+2022-10-01,Netherlands,NL,155.41
+2022-10-01,Norway (south),NO2,126.88
+2022-10-01,Poland,PL,134.25
+2022-10-01,Slovenia,SI,196.90
+2022-10-01,Sweden (south),SE4,74.15
+2022-10-01,Switzerland,CH,184.10
+2022-11-01,Austria,AT,212.49
+2022-11-01,Belgium,BE,180.41
+2022-11-01,Czechia,CZ,196.80
+2022-11-01,Denmark (east),DK2,145.06
+2022-11-01,Denmark (west),DK1,139.70
+2022-11-01,France,FR,191.88
+2022-11-01,Germany and Luxembourg,DE-LU,173.63
+2022-11-01,Hungary,HU,222.74
+2022-11-01,Italy (north),IT-North,227.57
+2022-11-01,Netherlands,NL,179.19
+2022-11-01,Norway (south),NO2,108.73
+2022-11-01,Poland,PL,170.86
+2022-11-01,Slovenia,SI,222.48
+2022-11-01,Sweden (south),SE4,123.69
+2022-11-01,Switzerland,CH,219.10
+2022-12-01,Austria,AT,261.21
+2022-12-01,Belgium,BE,269.28
+2022-12-01,Czechia,CZ,250.81
+2022-12-01,Denmark (east),DK2,248.88
+2022-12-01,Denmark (west),DK1,249.67
+2022-12-01,France,FR,270.89
+2022-12-01,Germany and Luxembourg,DE-LU,251.62
+2022-12-01,Hungary,HU,261.15
+2022-12-01,Italy (north),IT-North,303.88
+2022-12-01,Netherlands,NL,258.89
+2022-12-01,Norway (south),NO2,257.17
+2022-12-01,Poland,PL,173.78
+2022-12-01,Slovenia,SI,264.62
+2022-12-01,Sweden (south),SE4,248.06
+2022-12-01,Switzerland,CH,280.10
+2023-01-01,Austria,AT,144.56
+2023-01-01,Belgium,BE,130.70
+2023-01-01,Czechia,CZ,134.68
+2023-01-01,Denmark (east),DK2,99.76
+2023-01-01,Denmark (west),DK1,112.54
+2023-01-01,France,FR,132.10
+2023-01-01,Germany and Luxembourg,DE-LU,117.83
+2023-01-01,Hungary,HU,148.69
+2023-01-01,Italy (north),IT-North,176.94
+2023-01-01,Netherlands,NL,126.01
+2023-01-01,Norway (south),NO2,118.38
+2023-01-01,Poland,PL,132.50
+2023-01-01,Slovenia,SI,146.52
+2023-01-01,Sweden (south),SE4,93.34
+2023-01-01,Switzerland,CH,157.26
+2023-02-01,Austria,AT,144.60
+2023-02-01,Belgium,BE,143.51
+2023-02-01,Czechia,CZ,139.20
+2023-02-01,Denmark (east),DK2,100.65
+2023-02-01,Denmark (west),DK1,118.14
+2023-02-01,France,FR,148.76
+2023-02-01,Germany and Luxembourg,DE-LU,128.31
+2023-02-01,Hungary,HU,146.21
+2023-02-01,Italy (north),IT-North,162.12
+2023-02-01,Netherlands,NL,134.85
+2023-02-01,Norway (south),NO2,104.99
+2023-02-01,Poland,PL,136.78
+2023-02-01,Slovenia,SI,145.60
+2023-02-01,Sweden (south),SE4,91.75
+2023-02-01,Switzerland,CH,153.77
+2023-03-01,Austria,AT,113.37
+2023-03-01,Belgium,BE,109.59
+2023-03-01,Czechia,CZ,110.83
+2023-03-01,Denmark (east),DK2,89.66
+2023-03-01,Denmark (west),DK1,98.95
+2023-03-01,France,FR,111.96
+2023-03-01,Germany and Luxembourg,DE-LU,102.52
+2023-03-01,Hungary,HU,113.37
+2023-03-01,Italy (north),IT-North,141.01
+2023-03-01,Netherlands,NL,104.56
+2023-03-01,Norway (south),NO2,99.99
+2023-03-01,Poland,PL,120.44
+2023-03-01,Slovenia,SI,113.70
+2023-03-01,Sweden (south),SE4,81.80
+2023-03-01,Switzerland,CH,124.52
+2023-04-01,Austria,AT,104.80
+2023-04-01,Belgium,BE,105.53
+2023-04-01,Czechia,CZ,105.67
+2023-04-01,Denmark (east),DK2,83.65
+2023-04-01,Denmark (west),DK1,96.27
+2023-04-01,France,FR,106.36
+2023-04-01,Germany and Luxembourg,DE-LU,100.74
+2023-04-01,Hungary,HU,106.71
+2023-04-01,Italy (north),IT-North,135.55
+2023-04-01,Netherlands,NL,98.62
+2023-04-01,Norway (south),NO2,96.47
+2023-04-01,Poland,PL,122.09
+2023-04-01,Slovenia,SI,106.00
+2023-04-01,Sweden (south),SE4,65.16
+2023-04-01,Switzerland,CH,116.13
+2023-05-01,Austria,AT,82.32
+2023-05-01,Belgium,BE,80.18
+2023-05-01,Czechia,CZ,85.30
+2023-05-01,Denmark (east),DK2,66.15
+2023-05-01,Denmark (west),DK1,73.97
+2023-05-01,France,FR,77.55
+2023-05-01,Germany and Luxembourg,DE-LU,81.72
+2023-05-01,Hungary,HU,88.19
+2023-05-01,Italy (north),IT-North,105.53
+2023-05-01,Netherlands,NL,77.95
+2023-05-01,Norway (south),NO2,68.81
+2023-05-01,Poland,PL,105.72
+2023-05-01,Slovenia,SI,86.16
+2023-05-01,Sweden (south),SE4,64.69
+2023-05-01,Switzerland,CH,85.86
+2023-06-01,Austria,AT,94.81
+2023-06-01,Belgium,BE,93.14
+2023-06-01,Czechia,CZ,95.63
+2023-06-01,Denmark (east),DK2,91.42
+2023-06-01,Denmark (west),DK1,92.50
+2023-06-01,France,FR,91.29
+2023-06-01,Germany and Luxembourg,DE-LU,94.76
+2023-06-01,Hungary,HU,96.57
+2023-06-01,Italy (north),IT-North,105.35
+2023-06-01,Netherlands,NL,91.98
+2023-06-01,Norway (south),NO2,82.45
+2023-06-01,Poland,PL,118.17
+2023-06-01,Slovenia,SI,95.02
+2023-06-01,Sweden (south),SE4,88.64
+2023-06-01,Switzerland,CH,92.18
+2023-07-01,Austria,AT,84.84
+2023-07-01,Belgium,BE,75.35
+2023-07-01,Czechia,CZ,87.06
+2023-07-01,Denmark (east),DK2,65.24
+2023-07-01,Denmark (west),DK1,64.81
+2023-07-01,France,FR,77.65
+2023-07-01,Germany and Luxembourg,DE-LU,77.61
+2023-07-01,Hungary,HU,94.98
+2023-07-01,Italy (north),IT-North,110.61
+2023-07-01,Netherlands,NL,71.79
+2023-07-01,Norway (south),NO2,60.27
+2023-07-01,Poland,PL,115.80
+2023-07-01,Slovenia,SI,90.33
+2023-07-01,Sweden (south),SE4,35.65
+2023-07-01,Switzerland,CH,82.49
+2023-08-01,Austria,AT,92.70
+2023-08-01,Belgium,BE,91.96
+2023-08-01,Czechia,CZ,92.42
+2023-08-01,Denmark (east),DK2,86.29
+2023-08-01,Denmark (west),DK1,85.97
+2023-08-01,France,FR,90.87
+2023-08-01,Germany and Luxembourg,DE-LU,94.32
+2023-08-01,Hungary,HU,100.41
+2023-08-01,Italy (north),IT-North,111.17
+2023-08-01,Netherlands,NL,91.33
+2023-08-01,Norway (south),NO2,63.68
+2023-08-01,Poland,PL,107.08
+2023-08-01,Slovenia,SI,94.69
+2023-08-01,Sweden (south),SE4,41.78
+2023-08-01,Switzerland,CH,94.47
+2023-09-01,Austria,AT,101.38
+2023-09-01,Belgium,BE,94.35
+2023-09-01,Czechia,CZ,101.85
+2023-09-01,Denmark (east),DK2,85.48
+2023-09-01,Denmark (west),DK1,84.74
+2023-09-01,France,FR,88.71
+2023-09-01,Germany and Luxembourg,DE-LU,100.72
+2023-09-01,Hungary,HU,103.81
+2023-09-01,Italy (north),IT-North,116.15
+2023-09-01,Netherlands,NL,98.69
+2023-09-01,Norway (south),NO2,50.21
+2023-09-01,Poland,PL,109.84
+2023-09-01,Slovenia,SI,102.56
+2023-09-01,Sweden (south),SE4,43.20
+2023-09-01,Switzerland,CH,97.02
+2023-10-01,Austria,AT,99.25
+2023-10-01,Belgium,BE,86.40
+2023-10-01,Czechia,CZ,94.32
+2023-10-01,Denmark (east),DK2,56.84
+2023-10-01,Denmark (west),DK1,59.94
+2023-10-01,France,FR,84.26
+2023-10-01,Germany and Luxembourg,DE-LU,87.38
+2023-10-01,Hungary,HU,104.91
+2023-10-01,Italy (north),IT-North,133.46
+2023-10-01,Netherlands,NL,90.24
+2023-10-01,Norway (south),NO2,43.29
+2023-10-01,Poland,PL,95.43
+2023-10-01,Slovenia,SI,103.46
+2023-10-01,Sweden (south),SE4,30.75
+2023-10-01,Switzerland,CH,105.47
+2023-11-01,Austria,AT,93.59
+2023-11-01,Belgium,BE,91.47
+2023-11-01,Czechia,CZ,92.79
+2023-11-01,Denmark (east),DK2,81.49
+2023-11-01,Denmark (west),DK1,88.15
+2023-11-01,France,FR,88.96
+2023-11-01,Germany and Luxembourg,DE-LU,91.12
+2023-11-01,Hungary,HU,99.38
+2023-11-01,Italy (north),IT-North,122.01
+2023-11-01,Netherlands,NL,94.41
+2023-11-01,Norway (south),NO2,88.81
+2023-11-01,Poland,PL,98.38
+2023-11-01,Slovenia,SI,95.74
+2023-11-01,Sweden (south),SE4,73.55
+2023-11-01,Switzerland,CH,103.19
+2023-12-01,Austria,AT,73.17
+2023-12-01,Belgium,BE,69.40
+2023-12-01,Czechia,CZ,73.18
+2023-12-01,Denmark (east),DK2,70.88
+2023-12-01,Denmark (west),DK1,69.48
+2023-12-01,France,FR,68.47
+2023-12-01,Germany and Luxembourg,DE-LU,68.52
+2023-12-01,Hungary,HU,81.72
+2023-12-01,Italy (north),IT-North,115.76
+2023-12-01,Netherlands,NL,73.19
+2023-12-01,Norway (south),NO2,78.56
+2023-12-01,Poland,PL,80.12
+2023-12-01,Slovenia,SI,75.62
+2023-12-01,Sweden (south),SE4,71.28
+2023-12-01,Switzerland,CH,81.08
+2024-01-01,Austria,AT,81.33
+2024-01-01,Belgium,BE,78.56
+2024-01-01,Czechia,CZ,82.89
+2024-01-01,Denmark (east),DK2,78.21
+2024-01-01,Denmark (west),DK1,74.71
+2024-01-01,France,FR,76.59
+2024-01-01,Germany and Luxembourg,DE-LU,76.57
+2024-01-01,Hungary,HU,85.73
+2024-01-01,Italy (north),IT-North,99.34
+2024-01-01,Netherlands,NL,78.36
+2024-01-01,Norway (south),NO2,76.07
+2024-01-01,Poland,PL,93.51
+2024-01-01,Slovenia,SI,83.02
+2024-01-01,Sweden (south),SE4,74.55
+2024-01-01,Switzerland,CH,83.94
+2024-02-01,Austria,AT,65.78
+2024-02-01,Belgium,BE,61.52
+2024-02-01,Czechia,CZ,69.13
+2024-02-01,Denmark (east),DK2,54.72
+2024-02-01,Denmark (west),DK1,58.63
+2024-02-01,France,FR,58.37
+2024-02-01,Germany and Luxembourg,DE-LU,61.34
+2024-02-01,Hungary,HU,69.35
+2024-02-01,Italy (north),IT-North,87.91
+2024-02-01,Netherlands,NL,63.89
+2024-02-01,Norway (south),NO2,58.45
+2024-02-01,Poland,PL,75.95
+2024-02-01,Slovenia,SI,67.19
+2024-02-01,Sweden (south),SE4,49.24
+2024-02-01,Switzerland,CH,69.92
+2024-03-01,Austria,AT,63.64
+2024-03-01,Belgium,BE,61.17
+2024-03-01,Czechia,CZ,65.26
+2024-03-01,Denmark (east),DK2,61.05
+2024-03-01,Denmark (west),DK1,61.24
+2024-03-01,France,FR,53.59
+2024-03-01,Germany and Luxembourg,DE-LU,64.70
+2024-03-01,Hungary,HU,65.12
+2024-03-01,Italy (north),IT-North,89.44
+2024-03-01,Netherlands,NL,63.41
+2024-03-01,Norway (south),NO2,58.73
+2024-03-01,Poland,PL,75.36
+2024-03-01,Slovenia,SI,64.14
+2024-03-01,Sweden (south),SE4,56.05
+2024-03-01,Switzerland,CH,72.56
+2024-04-01,Austria,AT,58.72
+2024-04-01,Belgium,BE,48.01
+2024-04-01,Czechia,CZ,63.13
+2024-04-01,Denmark (east),DK2,60.48
+2024-04-01,Denmark (west),DK1,59.16
+2024-04-01,France,FR,28.23
+2024-04-01,Germany and Luxembourg,DE-LU,62.36
+2024-04-01,Hungary,HU,61.96
+2024-04-01,Italy (north),IT-North,87.28
+2024-04-01,Netherlands,NL,58.34
+2024-04-01,Norway (south),NO2,51.10
+2024-04-01,Poland,PL,80.87
+2024-04-01,Slovenia,SI,60.18
+2024-04-01,Sweden (south),SE4,53.79
+2024-04-01,Switzerland,CH,62.20
+2024-05-01,Austria,AT,64.14
+2024-05-01,Belgium,BE,54.45
+2024-05-01,Czechia,CZ,68.96
+2024-05-01,Denmark (east),DK2,58.12
+2024-05-01,Denmark (west),DK1,58.52
+2024-05-01,France,FR,27.17
+2024-05-01,Germany and Luxembourg,DE-LU,67.21
+2024-05-01,Hungary,HU,72.21
+2024-05-01,Italy (north),IT-North,94.16
+2024-05-01,Netherlands,NL,65.73
+2024-05-01,Norway (south),NO2,41.52
+2024-05-01,Poland,PL,85.57
+2024-05-01,Slovenia,SI,73.11
+2024-05-01,Sweden (south),SE4,43.54
+2024-05-01,Switzerland,CH,61.98
+2024-06-01,Austria,AT,67.72
+2024-06-01,Belgium,BE,60.85
+2024-06-01,Czechia,CZ,76.19
+2024-06-01,Denmark (east),DK2,66.79
+2024-06-01,Denmark (west),DK1,63.75
+2024-06-01,France,FR,37.60
+2024-06-01,Germany and Luxembourg,DE-LU,72.89
+2024-06-01,Hungary,HU,91.72
+2024-06-01,Italy (north),IT-North,101.39
+2024-06-01,Netherlands,NL,68.00
+2024-06-01,Norway (south),NO2,41.97
+2024-06-01,Poland,PL,105.46
+2024-06-01,Slovenia,SI,92.73
+2024-06-01,Sweden (south),SE4,55.47
+2024-06-01,Switzerland,CH,48.20
+2024-07-01,Austria,AT,63.40
+2024-07-01,Belgium,BE,54.56
+2024-07-01,Czechia,CZ,69.90
+2024-07-01,Denmark (east),DK2,62.84
+2024-07-01,Denmark (west),DK1,62.03
+2024-07-01,France,FR,47.03
+2024-07-01,Germany and Luxembourg,DE-LU,67.70
+2024-07-01,Hungary,HU,135.54
+2024-07-01,Italy (north),IT-North,107.61
+2024-07-01,Netherlands,NL,65.04
+2024-07-01,Norway (south),NO2,34.67
+2024-07-01,Poland,PL,109.07
+2024-07-01,Slovenia,SI,88.26
+2024-07-01,Sweden (south),SE4,37.67
+2024-07-01,Switzerland,CH,38.71
+2024-08-01,Austria,AT,85.11
+2024-08-01,Belgium,BE,65.53
+2024-08-01,Czechia,CZ,88.80
+2024-08-01,Denmark (east),DK2,72.61
+2024-08-01,Denmark (west),DK1,72.95
+2024-08-01,France,FR,54.56
+2024-08-01,Germany and Luxembourg,DE-LU,82.05
+2024-08-01,Hungary,HU,120.81
+2024-08-01,Italy (north),IT-North,124.47
+2024-08-01,Netherlands,NL,77.10
+2024-08-01,Norway (south),NO2,40.40
+2024-08-01,Poland,PL,100.12
+2024-08-01,Slovenia,SI,110.89
+2024-08-01,Sweden (south),SE4,39.94
+2024-08-01,Switzerland,CH,58.56
+2024-09-01,Austria,AT,81.94
+2024-09-01,Belgium,BE,66.65
+2024-09-01,Czechia,CZ,81.87
+2024-09-01,Denmark (east),DK2,70.41
+2024-09-01,Denmark (west),DK1,71.71
+2024-09-01,France,FR,51.86
+2024-09-01,Germany and Luxembourg,DE-LU,78.31
+2024-09-01,Hungary,HU,106.10
+2024-09-01,Italy (north),IT-North,115.78
+2024-09-01,Netherlands,NL,77.87
+2024-09-01,Norway (south),NO2,38.22
+2024-09-01,Poland,PL,95.01
+2024-09-01,Slovenia,SI,94.63
+2024-09-01,Sweden (south),SE4,27.01
+2024-09-01,Switzerland,CH,81.14
+2024-10-01,Austria,AT,85.58
+2024-10-01,Belgium,BE,77.90
+2024-10-01,Czechia,CZ,88.92
+2024-10-01,Denmark (east),DK2,76.34
+2024-10-01,Denmark (west),DK1,76.73
+2024-10-01,France,FR,62.06
+2024-10-01,Germany and Luxembourg,DE-LU,86.10
+2024-10-01,Hungary,HU,92.20
+2024-10-01,Italy (north),IT-North,114.41
+2024-10-01,Netherlands,NL,87.52
+2024-10-01,Norway (south),NO2,41.73
+2024-10-01,Poland,PL,103.25
+2024-10-01,Slovenia,SI,88.73
+2024-10-01,Sweden (south),SE4,26.47
+2024-10-01,Switzerland,CH,83.28
+2024-11-01,Austria,AT,130.82
+2024-11-01,Belgium,BE,108.94
+2024-11-01,Czechia,CZ,133.22
+2024-11-01,Denmark (east),DK2,95.28
+2024-11-01,Denmark (west),DK1,95.90
+2024-11-01,France,FR,100.53
+2024-11-01,Germany and Luxembourg,DE-LU,113.91
+2024-11-01,Hungary,HU,163.72
+2024-11-01,Italy (north),IT-North,130.67
+2024-11-01,Netherlands,NL,113.51
+2024-11-01,Norway (south),NO2,55.28
+2024-11-01,Poland,PL,120.64
+2024-11-01,Slovenia,SI,137.91
+2024-11-01,Sweden (south),SE4,73.00
+2024-11-01,Switzerland,CH,124.80
+2024-12-01,Austria,AT,129.67
+2024-12-01,Belgium,BE,105.22
+2024-12-01,Czechia,CZ,132.38
+2024-12-01,Denmark (east),DK2,92.73
+2024-12-01,Denmark (west),DK1,91.84
+2024-12-01,France,FR,98.18
+2024-12-01,Germany and Luxembourg,DE-LU,108.32
+2024-12-01,Hungary,HU,143.86
+2024-12-01,Italy (north),IT-North,135.34
+2024-12-01,Netherlands,NL,108.06
+2024-12-01,Norway (south),NO2,63.51
+2024-12-01,Poland,PL,109.48
+2024-12-01,Slovenia,SI,133.69
+2024-12-01,Sweden (south),SE4,60.16
+2024-12-01,Switzerland,CH,126.17
+2025-01-01,Austria,AT,133.85
+2025-01-01,Belgium,BE,112.00
+2025-01-01,Czechia,CZ,128.39
+2025-01-01,Denmark (east),DK2,100.12
+2025-01-01,Denmark (west),DK1,97.97
+2025-01-01,France,FR,102.27
+2025-01-01,Germany and Luxembourg,DE-LU,114.14
+2025-01-01,Hungary,HU,140.19
+2025-01-01,Italy (north),IT-North,143.32
+2025-01-01,Netherlands,NL,116.65
+2025-01-01,Norway (south),NO2,66.17
+2025-01-01,Poland,PL,114.07
+2025-01-01,Slovenia,SI,134.48
+2025-01-01,Sweden (south),SE4,66.27
+2025-01-01,Switzerland,CH,136.44
+2025-02-01,Austria,AT,140.81
+2025-02-01,Belgium,BE,128.75
+2025-02-01,Czechia,CZ,132.64
+2025-02-01,Denmark (east),DK2,117.94
+2025-02-01,Denmark (west),DK1,112.85
+2025-02-01,France,FR,122.66
+2025-02-01,Germany and Luxembourg,DE-LU,128.52
+2025-02-01,Hungary,HU,158.88
+2025-02-01,Italy (north),IT-North,150.56
+2025-02-01,Netherlands,NL,125.83
+2025-02-01,Norway (south),NO2,86.02
+2025-02-01,Poland,PL,133.82
+2025-02-01,Slovenia,SI,146.78
+2025-02-01,Sweden (south),SE4,92.04
+2025-02-01,Switzerland,CH,148.08
+2025-03-01,Austria,AT,103.91
+2025-03-01,Belgium,BE,91.21
+2025-03-01,Czechia,CZ,99.90
+2025-03-01,Denmark (east),DK2,82.80
+2025-03-01,Denmark (west),DK1,84.29
+2025-03-01,France,FR,76.88
+2025-03-01,Germany and Luxembourg,DE-LU,94.73
+2025-03-01,Hungary,HU,109.02
+2025-03-01,Italy (north),IT-North,121.24
+2025-03-01,Netherlands,NL,91.72
+2025-03-01,Norway (south),NO2,49.19
+2025-03-01,Poland,PL,99.31
+2025-03-01,Slovenia,SI,105.09
+2025-03-01,Sweden (south),SE4,55.13
+2025-03-01,Switzerland,CH,116.97
+2025-04-01,Austria,AT,81.04
+2025-04-01,Belgium,BE,73.39
+2025-04-01,Czechia,CZ,79.65
+2025-04-01,Denmark (east),DK2,75.81
+2025-04-01,Denmark (west),DK1,75.16
+2025-04-01,France,FR,42.21
+2025-04-01,Germany and Luxembourg,DE-LU,77.94
+2025-04-01,Hungary,HU,85.46
+2025-04-01,Italy (north),IT-North,100.27
+2025-04-01,Netherlands,NL,74.84
+2025-04-01,Norway (south),NO2,55.31
+2025-04-01,Poland,PL,85.94
+2025-04-01,Slovenia,SI,84.04
+2025-04-01,Sweden (south),SE4,53.17
+2025-04-01,Switzerland,CH,84.77
+2025-05-01,Austria,AT,70.55
+2025-05-01,Belgium,BE,61.07
+2025-05-01,Czechia,CZ,73.15
+2025-05-01,Denmark (east),DK2,63.08
+2025-05-01,Denmark (west),DK1,64.23
+2025-05-01,France,FR,19.38
+2025-05-01,Germany and Luxembourg,DE-LU,67.34
+2025-05-01,Hungary,HU,80.89
+2025-05-01,Italy (north),IT-North,93.79
+2025-05-01,Netherlands,NL,64.21
+2025-05-01,Norway (south),NO2,64.29
+2025-05-01,Poland,PL,94.08
+2025-05-01,Slovenia,SI,84.64
+2025-05-01,Sweden (south),SE4,55.09
+2025-05-01,Switzerland,CH,70.29
+2025-06-01,Austria,AT,66.46
+2025-06-01,Belgium,BE,65.33
+2025-06-01,Czechia,CZ,77.05
+2025-06-01,Denmark (east),DK2,56.45
+2025-06-01,Denmark (west),DK1,58.78
+2025-06-01,France,FR,40.74
+2025-06-01,Germany and Luxembourg,DE-LU,63.99
+2025-06-01,Hungary,HU,84.10
+2025-06-01,Italy (north),IT-North,110.30
+2025-06-01,Netherlands,NL,67.66
+2025-06-01,Norway (south),NO2,55.31
+2025-06-01,Poland,PL,81.50
+2025-06-01,Slovenia,SI,87.47
+2025-06-01,Sweden (south),SE4,37.08
+2025-06-01,Switzerland,CH,63.12
+2025-07-01,Austria,AT,87.91
+2025-07-01,Belgium,BE,83.07
+2025-07-01,Czechia,CZ,90.32
+2025-07-01,Denmark (east),DK2,79.96
+2025-07-01,Denmark (west),DK1,82.80
+2025-07-01,France,FR,57.98
+2025-07-01,Germany and Luxembourg,DE-LU,87.80
+2025-07-01,Hungary,HU,102.56
+2025-07-01,Italy (north),IT-North,112.64
+2025-07-01,Netherlands,NL,87.53
+2025-07-01,Norway (south),NO2,69.65
+2025-07-01,Poland,PL,102.44
+2025-07-01,Slovenia,SI,103.77
+2025-07-01,Sweden (south),SE4,41.42
+2025-07-01,Switzerland,CH,91.14
+2025-08-01,Austria,AT,74.29
+2025-08-01,Belgium,BE,68.98
+2025-08-01,Czechia,CZ,77.04
+2025-08-01,Denmark (east),DK2,75.32
+2025-08-01,Denmark (west),DK1,73.47
+2025-08-01,France,FR,54.44
+2025-08-01,Germany and Luxembourg,DE-LU,76.99
+2025-08-01,Hungary,HU,80.51
+2025-08-01,Italy (north),IT-North,107.38
+2025-08-01,Netherlands,NL,74.58
+2025-08-01,Norway (south),NO2,71.07
+2025-08-01,Poland,PL,89.58
+2025-08-01,Slovenia,SI,78.42
+2025-08-01,Sweden (south),SE4,65.65
+2025-08-01,Switzerland,CH,79.03
+2025-09-01,Austria,AT,92.28
+2025-09-01,Belgium,BE,63.60
+2025-09-01,Czechia,CZ,92.22
+2025-09-01,Denmark (east),DK2,83.29
+2025-09-01,Denmark (west),DK1,72.40
+2025-09-01,France,FR,34.81
+2025-09-01,Germany and Luxembourg,DE-LU,83.51
+2025-09-01,Hungary,HU,101.93
+2025-09-01,Italy (north),IT-North,107.49
+2025-09-01,Netherlands,NL,77.65
+2025-09-01,Norway (south),NO2,60.05
+2025-09-01,Poland,PL,107.54
+2025-09-01,Slovenia,SI,94.66
+2025-09-01,Sweden (south),SE4,64.16
+2025-09-01,Switzerland,CH,96.28
+2025-10-01,Austria,AT,108.92
+2025-10-01,Belgium,BE,75.07
+2025-10-01,Czechia,CZ,95.65
+2025-10-01,Denmark (east),DK2,82.15
+2025-10-01,Denmark (west),DK1,78.22
+2025-10-01,France,FR,57.47
+2025-10-01,Germany and Luxembourg,DE-LU,84.40
+2025-10-01,Hungary,HU,122.03
+2025-10-01,Italy (north),IT-North,112.12
+2025-10-01,Netherlands,NL,82.34
+2025-10-01,Norway (south),NO2,59.50
+2025-10-01,Poland,PL,104.92
+2025-10-01,Slovenia,SI,110.37
+2025-10-01,Sweden (south),SE4,64.83
+2025-10-01,Switzerland,CH,106.25
+2025-11-01,Austria,AT,116.02
+2025-11-01,Belgium,BE,86.19
+2025-11-01,Czechia,CZ,111.50
+2025-11-01,Denmark (east),DK2,93.70
+2025-11-01,Denmark (west),DK1,92.87
+2025-11-01,France,FR,59.13
+2025-11-01,Germany and Luxembourg,DE-LU,101.88
+2025-11-01,Hungary,HU,124.35
+2025-11-01,Italy (north),IT-North,118.25
+2025-11-01,Netherlands,NL,93.73
+2025-11-01,Norway (south),NO2,80.03
+2025-11-01,Poland,PL,124.05
+2025-11-01,Slovenia,SI,116.91
+2025-11-01,Sweden (south),SE4,73.40
+2025-11-01,Switzerland,CH,116.83
+2025-12-01,Austria,AT,114.04
+2025-12-01,Belgium,BE,85.35
+2025-12-01,Czechia,CZ,107.02
+2025-12-01,Denmark (east),DK2,82.08
+2025-12-01,Denmark (west),DK1,82.44
+2025-12-01,France,FR,68.73
+2025-12-01,Germany and Luxembourg,DE-LU,93.47
+2025-12-01,Hungary,HU,115.88
+2025-12-01,Italy (north),IT-North,115.50
+2025-12-01,Netherlands,NL,87.70
+2025-12-01,Norway (south),NO2,69.84
+2025-12-01,Poland,PL,116.53
+2025-12-01,Slovenia,SI,112.02
+2025-12-01,Sweden (south),SE4,59.51
+2025-12-01,Switzerland,CH,114.09
+2026-01-01,Austria,AT,141.44
+2026-01-01,Belgium,BE,108.52
+2026-01-01,Czechia,CZ,130.92
+2026-01-01,Denmark (east),DK2,109.88
+2026-01-01,Denmark (west),DK1,105.58
+2026-01-01,France,FR,100.65
+2026-01-01,Germany and Luxembourg,DE-LU,110.09
+2026-01-01,Hungary,HU,150.41
+2026-01-01,Italy (north),IT-North,133.80
+2026-01-01,Netherlands,NL,107.59
+2026-01-01,Norway (south),NO2,105.28
+2026-01-01,Poland,PL,143.26
+2026-01-01,Slovenia,SI,140.83
+2026-01-01,Sweden (south),SE4,105.71
+2026-01-01,Switzerland,CH,133.23
+2026-02-01,Austria,AT,109.19
+2026-02-01,Belgium,BE,85.13
+2026-02-01,Czechia,CZ,107.40
+2026-02-01,Denmark (east),DK2,113.44
+2026-02-01,Denmark (west),DK1,96.11
+2026-02-01,France,FR,46.02
+2026-02-01,Germany and Luxembourg,DE-LU,96.58
+2026-02-01,Hungary,HU,113.29
+2026-02-01,Italy (north),IT-North,115.89
+2026-02-01,Netherlands,NL,92.95
+2026-02-01,Norway (south),NO2,100.65
+2026-02-01,Poland,PL,115.73
+2026-02-01,Slovenia,SI,109.17
+2026-02-01,Sweden (south),SE4,106.59
+2026-02-01,Switzerland,CH,114.07
+2026-03-01,Austria,AT,112.38
+2026-03-01,Belgium,BE,92.61
+2026-03-01,Czechia,CZ,109.92
+2026-03-01,Denmark (east),DK2,97.02
+2026-03-01,Denmark (west),DK1,97.51
+2026-03-01,France,FR,63.85
+2026-03-01,Germany and Luxembourg,DE-LU,99.29
+2026-03-01,Hungary,HU,117.40
+2026-03-01,Italy (north),IT-North,144.15
+2026-03-01,Netherlands,NL,98.90
+2026-03-01,Norway (south),NO2,103.96
+2026-03-01,Poland,PL,104.63
+2026-03-01,Slovenia,SI,110.85
+2026-03-01,Sweden (south),SE4,78.60
+2026-03-01,Switzerland,CH,133.30
+2026-04-01,Austria,AT,86.65
+2026-04-01,Belgium,BE,78.93
+2026-04-01,Czechia,CZ,81.82
+2026-04-01,Denmark (east),DK2,79.36
+2026-04-01,Denmark (west),DK1,83.16
+2026-04-01,France,FR,39.80
+2026-04-01,Germany and Luxembourg,DE-LU,78.52
+2026-04-01,Hungary,HU,96.55
+2026-04-01,Italy (north),IT-North,121.06
+2026-04-01,Netherlands,NL,84.59
+2026-04-01,Norway (south),NO2,93.34
+2026-04-01,Poland,PL,83.03
+2026-04-01,Slovenia,SI,88.79
+2026-04-01,Sweden (south),SE4,61.32
+2026-04-01,Switzerland,CH,85.26
+2026-05-01,Austria,AT,99.98
+2026-05-01,Belgium,BE,91.77
+2026-05-01,Czechia,CZ,97.88
+2026-05-01,Denmark (east),DK2,99.58
+2026-05-01,Denmark (west),DK1,99.97
+2026-05-01,France,FR,52.20
+2026-05-01,Germany and Luxembourg,DE-LU,97.54
+2026-05-01,Hungary,HU,106.51
+2026-05-01,Italy (north),IT-North,122.53
+2026-05-01,Netherlands,NL,94.91
+2026-05-01,Norway (south),NO2,100.28
+2026-05-01,Poland,PL,101.87
+2026-05-01,Slovenia,SI,102.46
+2026-05-01,Sweden (south),SE4,87.05
+2026-05-01,Switzerland,CH,99.14
+2026-06-01,Austria,AT,106.72
+2026-06-01,Belgium,BE,112.13
+2026-06-01,Czechia,CZ,108.11
+2026-06-01,Denmark (east),DK2,108.96
+2026-06-01,Denmark (west),DK1,110.11
+2026-06-01,France,FR,66.07
+2026-06-01,Germany and Luxembourg,DE-LU,109.52
+2026-06-01,Hungary,HU,124.67
+2026-06-01,Italy (north),IT-North,133.66
+2026-06-01,Netherlands,NL,110.08
+2026-06-01,Norway (south),NO2,95.64
+2026-06-01,Poland,PL,114.43
+2026-06-01,Slovenia,SI,114.45
+2026-06-01,Sweden (south),SE4,94.76
+2026-06-01,Switzerland,CH,102.10
+2026-07-01,Austria,AT,117.22
+2026-07-01,Belgium,BE,109.25
+2026-07-01,Czechia,CZ,109.93
+2026-07-01,Denmark (east),DK2,102.63
+2026-07-01,Denmark (west),DK1,101.97
+2026-07-01,France,FR,95.23
+2026-07-01,Germany and Luxembourg,DE-LU,105.45
+2026-07-01,Hungary,HU,122.35
+2026-07-01,Italy (north),IT-North,156.22
+2026-07-01,Netherlands,NL,105.86
+2026-07-01,Norway (south),NO2,103.85
+2026-07-01,Poland,PL,112.10
+2026-07-01,Slovenia,SI,121.08
+2026-07-01,Sweden (south),SE4,78.22
+2026-07-01,Switzerland,CH,116.63
+2026-08-01,Austria,AT,148.06
+2026-08-01,Belgium,BE,129.32
+2026-08-01,Czechia,CZ,138.21
+2026-08-01,Denmark (east),DK2,126.91
+2026-08-01,Denmark (west),DK1,125.25
+2026-08-01,France,FR,122.80
+2026-08-01,Germany and Luxembourg,DE-LU,126.89
+2026-08-01,Hungary,HU,152.17
+2026-08-01,Italy (north),IT-North,177.10
+2026-08-01,Netherlands,NL,125.41
+2026-08-01,Norway (south),NO2,129.62
+2026-08-01,Poland,PL,134.40
+2026-08-01,Slovenia,SI,152.09
+2026-08-01,Sweden (south),SE4,72.90
+2026-08-01,Switzerland,CH,139.63
+2026-09-01,Austria,AT,173.66
+2026-09-01,Belgium,BE,156.41
+2026-09-01,Czechia,CZ,150.12
+2026-09-01,Denmark (east),DK2,143.32
+2026-09-01,Denmark (west),DK1,140.91
+2026-09-01,France,FR,143.30
+2026-09-01,Germany and Luxembourg,DE-LU,144.82
+2026-09-01,Hungary,HU,178.73
+2026-09-01,Italy (north),IT-North,205.78
+2026-09-01,Netherlands,NL,152.21
+2026-09-01,Norway (south),NO2,130.71
+2026-09-01,Poland,PL,149.93
+2026-09-01,Slovenia,SI,173.25
+2026-09-01,Sweden (south),SE4,106.95
+2026-09-01,Switzerland,CH,168.33
+2026-10-01,Austria,AT,220.18
+2026-10-01,Belgium,BE,174.19
+2026-10-01,Czechia,CZ,180.99
+2026-10-01,Denmark (east),DK2,162.81
+2026-10-01,Denmark (west),DK1,159.65
+2026-10-01,France,FR,165.83
+2026-10-01,Germany and Luxembourg,DE-LU,169.27
+2026-10-01,Hungary,HU,244.46
+2026-10-01,Italy (north),IT-North,235.58
+2026-10-01,Netherlands,NL,171.80
+2026-10-01,Norway (south),NO2,140.33
+2026-10-01,Poland,PL,169.24
+2026-10-01,Slovenia,SI,223.17
+2026-10-01,Sweden (south),SE4,140.43
+2026-10-01,Switzerland,CH,222.35
+2026-11-01,Austria,AT,261.21
+2026-11-01,Belgium,BE,232.86
+2026-11-01,Czechia,CZ,252.64
+2026-11-01,Denmark (east),DK2,243.58
+2026-11-01,Denmark (west),DK1,234.70
+2026-11-01,France,FR,212.71
+2026-11-01,Germany and Luxembourg,DE-LU,237.20
+2026-11-01,Hungary,HU,263.35
+2026-11-01,Italy (north),IT-North,254.66
+2026-11-01,Netherlands,NL,233.60
+2026-11-01,Norway (south),NO2,212.38
+2026-11-01,Poland,PL,236.65
+2026-11-01,Slovenia,SI,259.49
+2026-11-01,Sweden (south),SE4,238.16
+2026-11-01,Switzerland,CH,256.55

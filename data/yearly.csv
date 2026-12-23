@@ -1,0 +1,175 @@
+year,country,bidding_zone,price_eur_per_mwh,days
+2015,Belgium,BE,44.72,361
+2015,Czechia,CZ,32.32,365
+2015,Denmark (east),DK2,24.49,365
+2015,Denmark (west),DK1,22.90,365
+2015,France,FR,38.46,361
+2015,"Germany, Austria and Luxembourg",DE-AT-LU,31.83,361
+2015,Hungary,HU,40.60,365
+2015,Italy (north),IT-North,52.76,361
+2015,Netherlands,NL,40.06,361
+2015,Norway (south),NO2,19.82,365
+2015,Slovenia,SI,41.41,365
+2015,Sweden (south),SE4,22.90,365
+2015,Switzerland,CH,40.29,365
+2016,Belgium,BE,36.61,366
+2016,Czechia,CZ,31.15,366
+2016,Denmark (east),DK2,29.40,366
+2016,Denmark (west),DK1,26.67,366
+2016,France,FR,36.75,366
+2016,"Germany, Austria and Luxembourg",DE-AT-LU,28.98,366
+2016,Hungary,HU,35.43,366
+2016,Italy (north),IT-North,42.67,366
+2016,Netherlands,NL,32.24,366
+2016,Norway (south),NO2,25.15,366
+2016,Slovenia,SI,35.62,366
+2016,Sweden (south),SE4,29.53,366
+2016,Switzerland,CH,37.88,366
+2017,Belgium,BE,44.58,365
+2017,Czechia,CZ,36.46,365
+2017,Denmark (east),DK2,31.97,365
+2017,Denmark (west),DK1,30.09,365
+2017,France,FR,44.96,365
+2017,"Germany, Austria and Luxembourg",DE-AT-LU,34.20,365
+2017,Hungary,HU,50.35,365
+2017,Italy (north),IT-North,54.41,365
+2017,Netherlands,NL,39.31,365
+2017,Norway (south),NO2,28.83,365
+2017,Slovenia,SI,49.52,365
+2017,Sweden (south),SE4,32.18,365
+2017,Switzerland,CH,46.00,365
+2018,Austria,AT,59.93,92
+2018,Belgium,BE,55.27,365
+2018,Czechia,CZ,46.02,365
+2018,Denmark (east),DK2,46.20,365
+2018,Denmark (west),DK1,44.05,365
+2018,France,FR,50.20,365
+2018,Germany and Luxembourg,DE-LU,52.60,92
+2018,"Germany, Austria and Luxembourg",DE-AT-LU,41.73,273
+2018,Hungary,HU,51.00,365
+2018,Italy (north),IT-North,60.71,365
+2018,Netherlands,NL,52.53,365
+2018,Norway (south),NO2,43.25,365
+2018,Slovenia,SI,51.16,365
+2018,Sweden (south),SE4,46.36,365
+2018,Switzerland,CH,52.21,365
+2019,Austria,AT,40.06,365
+2019,Belgium,BE,39.35,365
+2019,Czechia,CZ,40.21,365
+2019,Denmark (east),DK2,39.84,365
+2019,Denmark (west),DK1,38.49,365
+2019,France,FR,39.45,365
+2019,Germany and Luxembourg,DE-LU,37.67,365
+2019,Hungary,HU,50.36,365
+2019,Italy (north),IT-North,51.25,365
+2019,Netherlands,NL,41.20,365
+2019,Norway (south),NO2,39.27,365
+2019,Poland,PL,46.20,42
+2019,Slovenia,SI,48.74,365
+2019,Sweden (south),SE4,39.80,365
+2019,Switzerland,CH,40.92,365
+2020,Austria,AT,33.14,366
+2020,Belgium,BE,31.88,366
+2020,Czechia,CZ,33.62,366
+2020,Denmark (east),DK2,28.41,366
+2020,Denmark (west),DK1,24.98,366
+2020,France,FR,32.20,366
+2020,Germany and Luxembourg,DE-LU,30.47,366
+2020,Hungary,HU,39.00,366
+2020,Italy (north),IT-North,37.79,366
+2020,Netherlands,NL,32.24,366
+2020,Norway (south),NO2,9.29,366
+2020,Poland,PL,46.65,366
+2020,Slovenia,SI,37.55,366
+2020,Sweden (south),SE4,25.86,366
+2020,Switzerland,CH,34.00,366
+2021,Austria,AT,106.85,365
+2021,Belgium,BE,104.11,365
+2021,Czechia,CZ,100.66,365
+2021,Denmark (east),DK2,87.91,365
+2021,Denmark (west),DK1,88.13,365
+2021,France,FR,109.17,365
+2021,Germany and Luxembourg,DE-LU,96.85,365
+2021,Hungary,HU,113.85,365
+2021,Italy (north),IT-North,125.19,365
+2021,Netherlands,NL,102.96,365
+2021,Norway (south),NO2,75.09,365
+2021,Poland,PL,87.03,365
+2021,Slovenia,SI,115.03,365
+2021,Sweden (south),SE4,80.52,365
+2021,Switzerland,CH,114.92,365
+2022,Austria,AT,261.41,365
+2022,Belgium,BE,244.54,365
+2022,Czechia,CZ,247.44,365
+2022,Denmark (east),DK2,210.16,365
+2022,Denmark (west),DK1,219.05,365
+2022,France,FR,275.89,365
+2022,Germany and Luxembourg,DE-LU,235.46,365
+2022,Hungary,HU,271.67,365
+2022,Italy (north),IT-North,307.82,365
+2022,Netherlands,NL,241.93,365
+2022,Norway (south),NO2,211.29,365
+2022,Poland,PL,166.72,365
+2022,Slovenia,SI,274.47,365
+2022,Sweden (south),SE4,152.10,365
+2022,Switzerland,CH,281.66,365
+2023,Austria,AT,102.15,365
+2023,Belgium,BE,97.28,365
+2023,Czechia,CZ,100.79,365
+2023,Denmark (east),DK2,81.26,365
+2023,Denmark (west),DK1,86.83,365
+2023,France,FR,96.86,365
+2023,Germany and Luxembourg,DE-LU,95.18,365
+2023,Hungary,HU,106.82,365
+2023,Italy (north),IT-North,127.78,365
+2023,Netherlands,NL,95.82,365
+2023,Norway (south),NO2,79.45,365
+2023,Poland,PL,111.65,365
+2023,Slovenia,SI,104.33,365
+2023,Sweden (south),SE4,64.88,365
+2023,Switzerland,CH,107.47,365
+2024,Austria,AT,81.53,366
+2024,Belgium,BE,70.32,366
+2024,Czechia,CZ,85.10,366
+2024,Denmark (east),DK2,70.86,366
+2024,Denmark (west),DK1,70.64,366
+2024,France,FR,58.01,366
+2024,Germany and Luxembourg,DE-LU,78.51,366
+2024,Hungary,HU,100.81,366
+2024,Italy (north),IT-North,107.41,366
+2024,Netherlands,NL,77.28,366
+2024,Norway (south),NO2,50.13,366
+2024,Poland,PL,96.25,366
+2024,Slovenia,SI,91.28,366
+2024,Sweden (south),SE4,49.72,366
+2024,Switzerland,CH,75.95,366
+2025,Austria,AT,98.94,365
+2025,Belgium,BE,82.57,365
+2025,Czechia,CZ,96.82,365
+2025,Denmark (east),DK2,82.49,365
+2025,Denmark (west),DK1,81.10,365
+2025,France,FR,61.07,365
+2025,Germany and Luxembourg,DE-LU,89.32,365
+2025,Hungary,HU,108.51,365
+2025,Italy (north),IT-North,115.86,365
+2025,Netherlands,NL,86.81,365
+2025,Norway (south),NO2,65.40,365
+2025,Poland,PL,104.29,365
+2025,Slovenia,SI,104.64,365
+2025,Sweden (south),SE4,60.43,365
+2025,Switzerland,CH,101.69,365
+2026,Austria,AT,152.18,357
+2026,Belgium,BE,130.86,357
+2026,Czechia,CZ,141.27,357
+2026,Denmark (east),DK2,132.58,357
+2026,Denmark (west),DK1,129.69,357
+2026,France,FR,108.00,357
+2026,Germany and Luxembourg,DE-LU,131.66,356
+2026,Hungary,HU,161.38,356
+2026,Italy (north),IT-North,168.44,357
+2026,Netherlands,NL,131.56,356
+2026,Norway (south),NO2,124.84,357
+2026,Poland,PL,140.52,357
+2026,Slovenia,SI,153.65,357
+2026,Sweden (south),SE4,112.76,357
+2026,Switzerland,CH,149.33,357

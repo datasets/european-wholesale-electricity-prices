@@ -1,0 +1,403 @@
+{
+  "name": "european-wholesale-electricity-prices",
+  "title": "European Wholesale Electricity Prices by Country",
+  "description": "Power on Germany's wholesale market cost €237 per megawatt hour in November 2026, three times the April price and the most since December 2022. Daily, monthly and yearly market prices in 15 European countries since 2015.",
+  "keywords": [
+    "European wholesale electricity prices",
+    "electricity prices by country Europe",
+    "day-ahead electricity price",
+    "Germany electricity spot price",
+    "France wholesale power price",
+    "euro per MWh electricity",
+    "EPEX spot price history",
+    "energy crisis electricity prices",
+    "negative electricity prices"
+  ],
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Creative Commons Attribution 4.0",
+      "path": "https://www.smard.de/en/datennutzung"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Bundesnetzagentur | SMARD.de, wholesale prices",
+      "path": "https://www.smard.de/en/downloadcenter/download-market-data"
+    }
+  ],
+  "upkeep": {
+    "mode": "living",
+    "refresh": "weekly",
+    "workflow": ".github/workflows/update.yml",
+    "gate": {
+      "resources": {
+        "daily": {
+          "key": [
+            "date",
+            "bidding_zone"
+          ],
+          "dateField": "date",
+          "maxKeyLoss": 0
+        },
+        "monthly": {
+          "key": [
+            "month",
+            "bidding_zone"
+          ],
+          "dateField": "month",
+          "maxKeyLoss": 0
+        },
+        "yearly": {
+          "key": [
+            "year",
+            "bidding_zone"
+          ],
+          "dateField": "year",
+          "maxKeyLoss": 0
+        }
+      }
+    }
+  },
+  "status": "monitored",
+  "resources": [
+    {
+      "name": "monthly",
+      "path": "data/monthly.csv",
+      "title": "Average wholesale electricity price each month",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "primaryKey": [
+          "month",
+          "bidding_zone"
+        ],
+        "fields": [
+          {
+            "name": "month",
+            "type": "date",
+            "description": "First day of the month."
+          },
+          {
+            "name": "country",
+            "type": "string",
+            "description": "Country or part of a country the price applies to."
+          },
+          {
+            "name": "bidding_zone",
+            "type": "string",
+            "description": "Code of the market area with a single price: AT, BE, CH, CZ, DE-LU, DE-AT-LU, DK1, DK2, FR, HU, IT-North, NL, NO2, PL, SE4 or SI."
+          },
+          {
+            "name": "price_eur_per_mwh",
+            "type": "number",
+            "description": "Average day-ahead price over the month, as published by SMARD. Euros per megawatt hour. Negative when suppliers paid to have power taken."
+          }
+        ]
+      }
+    },
+    {
+      "name": "yearly",
+      "path": "data/yearly.csv",
+      "title": "Average wholesale electricity price each year",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "primaryKey": [
+          "year",
+          "bidding_zone"
+        ],
+        "fields": [
+          {
+            "name": "year",
+            "type": "year",
+            "description": "Year."
+          },
+          {
+            "name": "country",
+            "type": "string",
+            "description": "Country or part of a country the price applies to."
+          },
+          {
+            "name": "bidding_zone",
+            "type": "string",
+            "description": "Code of the market area with a single price: AT, BE, CH, CZ, DE-LU, DE-AT-LU, DK1, DK2, FR, HU, IT-North, NL, NO2, PL, SE4 or SI."
+          },
+          {
+            "name": "price_eur_per_mwh",
+            "type": "number",
+            "description": "Average of the daily prices in the year. Euros per megawatt hour. Negative when suppliers paid to have power taken."
+          },
+          {
+            "name": "days",
+            "type": "integer",
+            "description": "Days with a price. A figure well under 365 means a part year."
+          }
+        ]
+      }
+    },
+    {
+      "name": "daily",
+      "path": "data/daily.csv",
+      "title": "Average wholesale electricity price each day",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "primaryKey": [
+          "date",
+          "bidding_zone"
+        ],
+        "fields": [
+          {
+            "name": "date",
+            "type": "date",
+            "description": "Day of delivery, German time."
+          },
+          {
+            "name": "country",
+            "type": "string",
+            "description": "Country or part of a country the price applies to."
+          },
+          {
+            "name": "bidding_zone",
+            "type": "string",
+            "description": "Code of the market area with a single price: AT, BE, CH, CZ, DE-LU, DE-AT-LU, DK1, DK2, FR, HU, IT-North, NL, NO2, PL, SE4 or SI."
+          },
+          {
+            "name": "price_eur_per_mwh",
+            "type": "number",
+            "description": "Average day-ahead price over the day. Euros per megawatt hour. Negative when suppliers paid to have power taken."
+          }
+        ]
+      }
+    }
+  ],
+  "views": [
+    {
+      "name": "monthly-prices",
+      "title": "Wholesale electricity in Germany cost €237 in November 2026, three times the April price",
+      "description": "Average price per megawatt hour each month. November was Germany's dearest month since December 2022, though still about half the peak of August 2022.",
+      "resources": [
+        "monthly"
+      ],
+      "specType": "vega-lite",
+      "spec": {
+        "width": "container",
+        "height": 340,
+        "transform": [
+          {
+            "calculate": "toDate(datum.month)",
+            "as": "when"
+          },
+          {
+            "filter": "datum.when >= datetime(2019,0,1) && indexof(['DE-LU','FR','IT-North'],datum.bidding_zone) >= 0"
+          },
+          {
+            "calculate": "toNumber(datum.price_eur_per_mwh)",
+            "as": "price"
+          },
+          {
+            "calculate": "datum.bidding_zone == 'DE-LU' ? 'Germany' : datum.country",
+            "as": "place"
+          }
+        ],
+        "mark": {
+          "type": "line"
+        },
+        "encoding": {
+          "x": {
+            "field": "when",
+            "type": "temporal",
+            "axis": {
+              "title": null,
+              "format": "%Y",
+              "tickCount": "year",
+              "grid": false
+            }
+          },
+          "y": {
+            "field": "price",
+            "type": "quantitative",
+            "axis": {
+              "title": "Euros per megawatt hour",
+              "tickCount": 6
+            },
+            "scale": {
+              "domainMin": 0
+            }
+          },
+          "color": {
+            "field": "place",
+            "type": "nominal",
+            "title": null,
+            "scale": {
+              "domain": [
+                "Germany",
+                "France",
+                "Italy (north)"
+              ],
+              "range": [
+                "#111827",
+                "#2563eb",
+                "#a3a9b3"
+              ]
+            },
+            "legend": {
+              "orient": "top",
+              "symbolType": "stroke",
+              "symbolStrokeWidth": 3
+            }
+          },
+          "strokeWidth": {
+            "condition": {
+              "test": "datum.place == 'Germany'",
+              "value": 2.8
+            },
+            "value": 1.6
+          },
+          "tooltip": [
+            {
+              "field": "place",
+              "title": "Country"
+            },
+            {
+              "field": "when",
+              "type": "temporal",
+              "title": "Month",
+              "format": "%B %Y"
+            },
+            {
+              "field": "price",
+              "title": "Euros per megawatt hour",
+              "format": ".0f"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "prices-2019-2025",
+      "title": "In 2019 power cost €38 to €51 across these markets; by 2025, €60 to €116",
+      "description": "Average price per megawatt hour in 2019 (grey) and 2025 (black). Southern Sweden and France had the cheapest power in 2025, northern Italy the dearest.",
+      "resources": [
+        "yearly"
+      ],
+      "specType": "vega-lite",
+      "spec": {
+        "width": "container",
+        "height": 360,
+        "transform": [
+          {
+            "calculate": "isDate(datum.year) ? utcyear(datum.year) : toNumber(datum.year)",
+            "as": "yr"
+          },
+          {
+            "filter": "(datum.yr == 2019 || datum.yr == 2025) && datum.bidding_zone != 'PL'"
+          },
+          {
+            "calculate": "toNumber(datum.price_eur_per_mwh)",
+            "as": "price"
+          },
+          {
+            "calculate": "toString(datum.yr)",
+            "as": "y"
+          },
+          {
+            "calculate": "datum.bidding_zone == 'DE-LU' ? 'Germany' : datum.country",
+            "as": "place"
+          },
+          {
+            "calculate": "datum.yr == 2025 ? datum.price : 0",
+            "as": "p25"
+          }
+        ],
+        "encoding": {
+          "y": {
+            "field": "place",
+            "type": "nominal",
+            "sort": {
+              "field": "p25",
+              "op": "max",
+              "order": "ascending"
+            },
+            "axis": {
+              "title": null,
+              "labelFontSize": 12
+            }
+          },
+          "x": {
+            "field": "price",
+            "type": "quantitative",
+            "axis": {
+              "title": "Euros per megawatt hour",
+              "tickCount": 6
+            },
+            "scale": {
+              "domain": [
+                0,
+                120
+              ]
+            }
+          }
+        },
+        "layer": [
+          {
+            "mark": {
+              "type": "line",
+              "color": "#d1d5db",
+              "strokeWidth": 2
+            },
+            "encoding": {
+              "detail": {
+                "field": "place"
+              }
+            }
+          },
+          {
+            "mark": {
+              "type": "point",
+              "filled": true,
+              "size": 90,
+              "opacity": 1
+            },
+            "encoding": {
+              "color": {
+                "field": "y",
+                "type": "nominal",
+                "title": null,
+                "scale": {
+                  "domain": [
+                    "2019",
+                    "2025"
+                  ],
+                  "range": [
+                    "#a3a9b3",
+                    "#111827"
+                  ]
+                },
+                "legend": {
+                  "orient": "top"
+                }
+              },
+              "tooltip": [
+                {
+                  "field": "place",
+                  "title": "Country"
+                },
+                {
+                  "field": "y",
+                  "title": "Year"
+                },
+                {
+                  "field": "price",
+                  "title": "Euros per megawatt hour",
+                  "format": ".0f"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    }
+  ]
+}
