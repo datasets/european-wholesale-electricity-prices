@@ -7,6 +7,10 @@ Power on Germany's wholesale market cost €237 per megawatt hour in November 20
 - **2019 was the closest these markets came to one price.** The yearly average was between €38 and €51 everywhere we have a full year of data. By 2025 it ran from €60 in southern Sweden and €61 in France to €116 in northern Italy.
 - **On some days power is worth less than nothing.** On Sunday 2 July 2023 the average for the whole day was minus €89 in the Netherlands and minus €54 in Germany.
 
+## Stories from this data
+
+- [Why is Europe's electricity so expensive again?](https://datahub.io/blog/europe-power-prices): In November 2026 power cost more than in any month since 2022.
+
 ## Data
 
 - `data/monthly.csv`: average price each month, by country, for finished months.
