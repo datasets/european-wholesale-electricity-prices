@@ -62382,7 +62382,10 @@ date,country,bidding_zone,price_eur_per_mwh
 2026-12-19,Denmark (east),DK2,132.88
 2026-12-19,Denmark (west),DK1,130.50
 2026-12-19,France,FR,58.32
+2026-12-19,Germany and Luxembourg,DE-LU,132.08
+2026-12-19,Hungary,HU,174.81
 2026-12-19,Italy (north),IT-North,187.56
+2026-12-19,Netherlands,NL,123.00
 2026-12-19,Norway (south),NO2,147.16
 2026-12-19,Poland,PL,148.66
 2026-12-19,Slovenia,SI,174.13
@@ -62448,3 +62451,78 @@ date,country,bidding_zone,price_eur_per_mwh
 2026-12-23,Slovenia,SI,175.45
 2026-12-23,Sweden (south),SE4,147.61
 2026-12-23,Switzerland,CH,182.64
+2026-12-24,Austria,AT,152.81
+2026-12-24,Belgium,BE,89.37
+2026-12-24,Czechia,CZ,108.01
+2026-12-24,Denmark (east),DK2,85.49
+2026-12-24,Denmark (west),DK1,84.76
+2026-12-24,France,FR,89.60
+2026-12-24,Germany and Luxembourg,DE-LU,82.01
+2026-12-24,Hungary,HU,133.08
+2026-12-24,Italy (north),IT-North,184.35
+2026-12-24,Netherlands,NL,93.77
+2026-12-24,Norway (south),NO2,130.29
+2026-12-24,Poland,PL,101.14
+2026-12-24,Slovenia,SI,136.92
+2026-12-24,Sweden (south),SE4,84.89
+2026-12-24,Switzerland,CH,153.62
+2026-12-25,Austria,AT,136.79
+2026-12-25,Belgium,BE,130.64
+2026-12-25,Czechia,CZ,136.16
+2026-12-25,Denmark (east),DK2,134.70
+2026-12-25,Denmark (west),DK1,134.66
+2026-12-25,France,FR,117.72
+2026-12-25,Germany and Luxembourg,DE-LU,135.11
+2026-12-25,Hungary,HU,136.55
+2026-12-25,Italy (north),IT-North,175.86
+2026-12-25,Netherlands,NL,132.79
+2026-12-25,Norway (south),NO2,142.95
+2026-12-25,Poland,PL,136.01
+2026-12-25,Slovenia,SI,137.12
+2026-12-25,Sweden (south),SE4,118.58
+2026-12-25,Switzerland,CH,140.61
+2026-12-26,Austria,AT,95.73
+2026-12-26,Belgium,BE,81.55
+2026-12-26,Czechia,CZ,87.21
+2026-12-26,Denmark (east),DK2,43.25
+2026-12-26,Denmark (west),DK1,43.29
+2026-12-26,France,FR,80.79
+2026-12-26,Germany and Luxembourg,DE-LU,81.43
+2026-12-26,Hungary,HU,90.15
+2026-12-26,Italy (north),IT-North,153.95
+2026-12-26,Netherlands,NL,81.79
+2026-12-26,Norway (south),NO2,101.82
+2026-12-26,Poland,PL,88.22
+2026-12-26,Slovenia,SI,90.91
+2026-12-26,Sweden (south),SE4,6.95
+2026-12-26,Switzerland,CH,111.01
+2026-12-27,Austria,AT,61.59
+2026-12-27,Belgium,BE,50.54
+2026-12-27,Czechia,CZ,63.59
+2026-12-27,Denmark (east),DK2,25.77
+2026-12-27,Denmark (west),DK1,29.22
+2026-12-27,France,FR,44.66
+2026-12-27,Germany and Luxembourg,DE-LU,35.04
+2026-12-27,Hungary,HU,81.70
+2026-12-27,Italy (north),IT-North,176.64
+2026-12-27,Netherlands,NL,60.51
+2026-12-27,Norway (south),NO2,111.03
+2026-12-27,Poland,PL,55.63
+2026-12-27,Slovenia,SI,72.71
+2026-12-27,Sweden (south),SE4,1.39
+2026-12-27,Switzerland,CH,62.54
+2026-12-28,Austria,AT,99.87
+2026-12-28,Belgium,BE,51.88
+2026-12-28,Czechia,CZ,86.80
+2026-12-28,Denmark (east),DK2,27.49
+2026-12-28,Denmark (west),DK1,27.97
+2026-12-28,France,FR,52.48
+2026-12-28,Germany and Luxembourg,DE-LU,32.85
+2026-12-28,Hungary,HU,103.07
+2026-12-28,Italy (north),IT-North,180.70
+2026-12-28,Netherlands,NL,60.14
+2026-12-28,Norway (south),NO2,102.84
+2026-12-28,Poland,PL,83.62
+2026-12-28,Slovenia,SI,103.60
+2026-12-28,Sweden (south),SE4,14.74
+2026-12-28,Switzerland,CH,97.98
